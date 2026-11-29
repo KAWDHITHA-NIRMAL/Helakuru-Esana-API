@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-11-29/124996-A-notification-from-the-Ministry-of-Education-to-consider-to.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/nalaka-kaluwawa-km.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-11-29/125007-Sri-Lanka-wins-Asian-Rising-Stars-ODI-Championship.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/sl-vs-pak-final-ep.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>හෙට සාමාන්‍ය පාසල් දිනයක් ලෙස සලකා කටයුතු කරන ලෙස අධ්‍යාපන අමාත්‍යාංශයෙන් දැනුම්දීමක්</h2>
-<p><i>A notification from the Ministry of Education to consider tomorrow as a normal school day</i></p>
+<h2>ආසියානු නැගීඑන තරු එක්දින ක්‍රිකට් තරගාවලියේ ශූරතාව ශ්‍රී ලංකාවට</h2>
+<p><i>Sri Lanka wins Asian Rising Stars ODI Championship</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-29&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=14%3A42%3A45&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=22%3A53%3A18&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=8&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=228&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-11-29/124996-A-notification-from-the-Ministry-of-Education-to-consider-to.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-11-29/125007-Sri-Lanka-wins-Asian-Rising-Stars-ODI-Championship.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-11-29/124995-22-injured-in-bus-accident-on-Kandy-Mahiyanganaya-main-road.md"><b>මහනුවර - මහියංගනය ප්‍රධාන මාර්ගයේ බස් රථ අනතුරකින් 22ක් තුවාල ලබයි</b></a> <code>13:33:32</code></li>
-    <li><a href="News/2026-11-29/124994-Last-date-for-filing-income-tax-returns-extended-to-December.md"><b>ආදායම් බදු වාර්තා ගොනු කිරීමේ අවසන් දිනය දෙසැම්බර් 14 දක්වා දීර්ඝ කෙරේ</b></a> <code>13:18:47</code></li>
-    <li><a href="News/2026-11-29/124993-Total-number-of-vehicles-handled-through-Hambantota-Port-rea.md"><b>හම්බන්තොට වරාය හරහා මෙහෙයවා ඇති සමස්ත වාහන සංඛ්‍යාව මිලියන 5ක සන්ධිස්ථානයට පැමිණෙයි</b></a> <code>11:55:00</code></li>
-    <li><a href="News/2026-11-29/124992-17-bags-found-on-Polathumodara-beach-in-Mirissa-identified-a.md"><b>මිරිස්ස - පොල්අතුමෝදර වෙරළේ උර 17ක තිබී ඇත්තේ අයිස් මත්ද්‍රව්‍ය බවට හඳුනා ගැනේ</b></a> <code>11:01:30</code></li>
-    <li><a href="News/2026-11-29/124991-Asia-Cup-Rising-Stars-final-today.md"><b>Asia Cup Rising Stars අවසන් මහා තරගය අද</b></a> <code>10:10:22</code></li>
+    <li><a href="News/2026-11-29/125006-Petrol-92-octane-price-reduced-by-Rs.-30.md"><b>පෙට්‍රල් 92 ඔක්ටේන් මිල රුපියල් 30 කින් පහළට</b></a> <code>22:07:19</code></li>
+    <li><a href="News/2026-11-29/125005-Funeral-of-Dinuka-Sandaruwan,-who-donated-his-heart-to-save-.md"><b>සිය හදවත තවත් ජීවිතයක් බේරා ගැනීම වෙනුවෙන් පරිත්‍යාග කළ, දිනුක සඳරුවන්ගේ අවසන් කටයුතු සිදු කෙරේ</b></a> <code>20:32:56</code></li>
+    <li><a href="News/2026-11-29/125004-Transport-authorities-announce-that-buses-and-trains-will-op.md"><b>හෙට බස් හා දුම්රිය සාමාන්‍ය පරිදි ධාවනය වන බවට ප්‍රවාහන බලධාරීන්ගෙන් දැනුම්දීමක්</b></a> <code>20:25:00</code></li>
+    <li><a href="News/2026-11-29/125003-Many-trade-unions-in-several-other-sectors-have-decided-not-.md"><b>තවත් ක්ෂේත්‍ර කිහිපයක වෘත්තීය සංගම් රැසක් හෙට වැඩවර්ජනයට සහාය නොදැක්වීමට තීරණය කරයි</b></a> <code>20:00:00</code></li>
+    <li><a href="News/2026-11-29/125002-Trade-unions-in-several-sectors-decide-to-report-sick-leave-.md"><b>ක්ෂේත්‍ර කිහිපයක වෘත්තීය සමිති හෙට අසනීප නිවාඩු වාර්තා කිරීමට තීරණය කරයි</b></a> <code>19:43:00</code></li>
   </ul>
 </details>
 
