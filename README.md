@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-11-29/124988-Today's-weather-forecast.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/weather-thumb-new-1[1].jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-11-29/124996-A-notification-from-the-Ministry-of-Education-to-consider-to.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/nalaka-kaluwawa-km.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අද කාලගුණ නිවේදනය</h2>
-<p><i>Today's weather forecast</i></p>
+<h2>හෙට සාමාන්‍ය පාසල් දිනයක් ලෙස සලකා කටයුතු කරන ලෙස අධ්‍යාපන අමාත්‍යාංශයෙන් දැනුම්දීමක්</h2>
+<p><i>A notification from the Ministry of Education to consider tomorrow as a normal school day</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-29&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=06%3A49%3A28&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=14%3A42%3A45&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=0&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=8&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-11-29/124988-Today's-weather-forecast.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-11-29/124996-A-notification-from-the-Ministry-of-Education-to-consider-to.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-11-28/124985-No-Increase-in-Chicken-Prices-During-the-Festive-Season,-Egg.md"><b>උත්සව සමයේ කුකුළු මස් මිල ඉහළ යාමක් නැහැ, ඉල්ලුම අනුව බිත්තර මිල තීරණය වේවි - කුකුළු ව්‍යාපාරිකයින්ගේ සංගමය</b></a> <code>13:20:00</code></li>
-    <li><a href="News/2026-11-28/124987-Parliamentary-Select-Committee-Appointed-Under-the-Chairmans.md"><b>1983 කළු ජූලිය පිළිබඳ සෙවීම සඳහා සරෝජා පෝල්රාජ්ගේ සභාපතිත්වයෙන් පාර්ලිමේන්තු විශේෂ කාරක සභාවක් පත් කෙරේ</b></a> <code>12:20:00</code></li>
-    <li><a href="News/2026-11-28/124986-Police-Open-Fire-on-a-Van-in-the-Eheliyagoda-Area.md"><b>ඇහැළියගොඩ ප්‍රදේශයේදී පොලිසියෙන් වෑන් රථයකට වෙඩි ප්‍රහාරයක්</b></a> <code>11:55:00</code></li>
-    <li><a href="News/2026-11-28/124984-Official-Website-of-the-Department-of-Motor-Traffic-Restored.md"><b>මෝටර් රථ ප්‍රවාහන දෙපාර්තමේන්තුවේ නිල වෙබ් අඩවිය යථා තත්ත්වයට</b></a> <code>10:10:00</code></li>
-    <li><a href="News/2026-11-28/124983-60th-Anniversary-Celebration-of-the-World-Buddhist-Sangha-Co.md"><b>ලෝක බෞද්ධ සංඝ සම්මේලනයේ 60 වන සංවත්සර උත්සවය ජනපතිවරයාගේ සහභාගීත්වයෙන් අද පැවැත්වෙයි</b></a> <code>09:30:00</code></li>
+    <li><a href="News/2026-11-29/124995-22-injured-in-bus-accident-on-Kandy-Mahiyanganaya-main-road.md"><b>මහනුවර - මහියංගනය ප්‍රධාන මාර්ගයේ බස් රථ අනතුරකින් 22ක් තුවාල ලබයි</b></a> <code>13:33:32</code></li>
+    <li><a href="News/2026-11-29/124994-Last-date-for-filing-income-tax-returns-extended-to-December.md"><b>ආදායම් බදු වාර්තා ගොනු කිරීමේ අවසන් දිනය දෙසැම්බර් 14 දක්වා දීර්ඝ කෙරේ</b></a> <code>13:18:47</code></li>
+    <li><a href="News/2026-11-29/124993-Total-number-of-vehicles-handled-through-Hambantota-Port-rea.md"><b>හම්බන්තොට වරාය හරහා මෙහෙයවා ඇති සමස්ත වාහන සංඛ්‍යාව මිලියන 5ක සන්ධිස්ථානයට පැමිණෙයි</b></a> <code>11:55:00</code></li>
+    <li><a href="News/2026-11-29/124992-17-bags-found-on-Polathumodara-beach-in-Mirissa-identified-a.md"><b>මිරිස්ස - පොල්අතුමෝදර වෙරළේ උර 17ක තිබී ඇත්තේ අයිස් මත්ද්‍රව්‍ය බවට හඳුනා ගැනේ</b></a> <code>11:01:30</code></li>
+    <li><a href="News/2026-11-29/124991-Asia-Cup-Rising-Stars-final-today.md"><b>Asia Cup Rising Stars අවසන් මහා තරගය අද</b></a> <code>10:10:22</code></li>
   </ul>
 </details>
 
