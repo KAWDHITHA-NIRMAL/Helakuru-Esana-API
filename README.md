@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-02/125096-Namal-Rajapaksa-brought-before-a-three-judge-bench-of-the-Co.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/namal-airbus-ghbg.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-03/125125-Record-El-Niño-conditions-may-persist-until-March-2027-World.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/El-Niño-t.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>එයාර් බස් නඩුව සඳහා නාමල් රාජපක්ෂ කොළඹ ත්‍රිපුද්ගල මහාධිකරණ විනිසුරු මඩුල්ල හමුවට රැගෙන එයි</h2>
-<p><i>Namal Rajapaksa brought before a three-judge bench of the Colombo High Court in the Airbus case</i></p>
+<h2>වාර්තාගත එල් නිනෝ තත්ත්වය 2027 මාර්තු දක්වා පැවතිය හැකියි - ලෝක කාලගුණ විද්‍යා සංවිධානය</h2>
+<p><i>Record El Niño conditions may persist until March 2027 - World Meteorological Organization</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-02&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=13%3A21%3A19&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-03&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=15%3A05%3A18&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=0&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=7&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-02/125096-Namal-Rajapaksa-brought-before-a-three-judge-bench-of-the-Co.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-03/125125-Record-El-Niño-conditions-may-persist-until-March-2027-World.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-02/125095-Money-laundering-case-against-Yoshitha-Rajapaksa-called-for-.md"><b>යෝෂිත රාජපක්ෂට එරෙහි මුදල් විශුද්ධීකරණ නඩුව වැඩිදුර පූර්ව නඩු විභාග සම්මන්ත්‍රණය සඳහා දෙසැම්බර් 11 කැඳවයි</b></a> <code>12:47:23</code></li>
-    <li><a href="News/2026-12-02/125094-Over-3,000-People-in-the-Country-Live-Without-Knowing-They-A.md"><b>මෙරට තුළ 3,000කට අධික පිරිසක් තමන්ට HIV ආසාදිත බව නොදැන ජීවත් වෙනවා - සෞඛ්‍ය අංශ</b></a> <code>12:30:00</code></li>
-    <li><a href="News/2026-12-02/125093-Ordinary-Level-tuition-classes-prohibited-after-midnight-tod.md"><b>සාමාන්‍ය පෙළ උපකාරක පන්ති පැවත්වීම අද මැදියම් රැයෙන් පසු තහනම්</b></a> <code>12:00:00</code></li>
-    <li><a href="News/2026-12-02/125086-Public-Informed-About-Sri-Lanka's-Third-Heart-Transplant-Per.md"><b>වසර 09කට පසු ශ්‍රී ලංකාවේ සිදු කළ තුන්වන හදවත් බද්ධය ගැන මහජනතාව දැනුවත් කරයි</b></a> <code>11:25:00</code></li>
-    <li><a href="News/2026-12-02/125091-I-May-Be-Aged.-However,-Just-as-It-Happened-Throughout-Histo.md"><b>මා වයෝවෘද්ධ විය හැක. එහෙත්, ඉතිහාසය පුරා සිදු වූවා සේම මහින්දලා අනාගතයේ ද බිහි වනු ඇත - හිටපු ජනපති මහින්ද</b></a> <code>10:55:00</code></li>
+    <li><a href="News/2026-12-03/125126-GMOA-decides-to-launch-a-24-hour-token-strike-in-three-provi.md"><b>පළාත් තුනක හෙට පැය 24ක සංකේත වැඩවර්ජනයක් දියත් කිරීමට GMOA තීරණය කරයි</b></a> <code>14:12:41</code></li>
+    <li><a href="News/2026-12-03/125124-Sri-Lanka-has-made-some-progress-despite-economic-shocks-IMF.md"><b>ආර්ථික කම්පන මධ්‍යයේ වුවද ශ්‍රී ලංකාව යම් ප්‍රගතියක් අත්කර ගෙන තිබෙනවා - IMF</b></a> <code>13:34:12</code></li>
+    <li><a href="News/2026-12-03/125121-Sri-Lankan-marine-biologist-Asha-de-Vos-receives-UN-Champion.md"><b>ශ්‍රී ලාංකික සාගර ජීව විද්‍යාඥ Asha de Vos එක්සත් ජාතීන්ගේ Champions of the Earth ගෞරව සම්මානයට පාත්‍ර වෙයි</b></a> <code>12:49:13</code></li>
+    <li><a href="News/2026-12-03/125122-Body-of-13-year-old-student-who-fell-into-Brahmanagama-Maha-.md"><b>හෝමාගම, බ්‍රාහ්මණගම මහඇළට වැටී අතුරුදන් ව සිටි 13 හැවිරිදි සිසුවාගේ සිරුර සොයා ගැනේ</b></a> <code>12:32:10</code></li>
+    <li><a href="News/2026-12-03/125117-Speaker's-certificate-recorded-on-Foreign-Terrorist-Fighters.md"><b>විදේශීය ත්‍රස්තවාදී සටන්කරුවන් වැළැක්වීමේ පනත් කෙටුම්පතට කතානායකවරයාගේ සහතිකය සටහන් කෙරේ</b></a> <code>12:26:18</code></li>
   </ul>
 </details>
 
