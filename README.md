@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-04/125158-A-Special-Statement-From-Wasantha-Samarasinghe-Expressing-Re.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/wasantha-samara-sep.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-04/125170-Hundreds-of-Thousands-of-Farmers-in-This-Country-Have-Been-S.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/sajith-premadasa-parliment-2024.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අලි සම්බන්ධව සිදු කළ කතාබහ පිිළිබඳව කණගාටුව පළ කරමින්, වසන්ත සමරසිංහගෙන් විශේෂ ප්‍රකාශයක්</h2>
-<p><i>A Special Statement From Wasantha Samarasinghe Expressing Regret Regarding the Conversation Held About Elephants</i></p>
+<h2>මේ රටේ ලක්ෂ සංඛ්‍යාත ගොවි ජනතාව, මේ ආණ්ඩුව විසින් පොළොවේ ගහලා තියෙන්නේ - සජිත්</h2>
+<p><i>Hundreds of Thousands of Farmers in This Country Have Been Slammed on the Ground by This Government - Sajith</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-04&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=12%3A22%3A59&color=16a34a&style=flat-square" alt="Time" />
-  <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=12&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=19%3A20%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Category&message=Statements&color=ea580c&style=flat-square" alt="Category" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=47&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-04/125158-A-Special-Statement-From-Wasantha-Samarasinghe-Expressing-Re.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-04/125170-Hundreds-of-Thousands-of-Farmers-in-This-Country-Have-Been-S.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-04/125150-Issuing-of-a-Special-Priority-Identity-Card-for-the-Differen.md"><b>ආබාධ සහිත ප්‍රජාව සඳහා විශේෂ ප්‍රමුඛතා හැඳුනුම්පතක් නිකුත් කිරීම සිදු කෙරේ</b></a> <code>12:20:00</code></li>
-    <li><a href="News/2026-12-04/125142-Letter-of-Intent-Signed-Between-Sri-Lanka-and-Indonesia-to-D.md"><b>ශ්‍රී ලංකාව සහ ඉන්දුනීසියාව අතර ආරක්ෂක සබඳතා වර්ධනය කර ගැනීමේ අභිප්‍රාය ලිපියකට අත්සන් තබයි</b></a> <code>12:10:00</code></li>
-    <li><a href="News/2026-12-04/125151-Inflation-of-9.4%-Is-a-Very-High-Value,-Action-Must-Be-Taken.md"><b>9.4% ක උද්ධමනය ඉතා ඉහළ අගයක්, එය අඩු කර ගැනීමට කටයුතු කළ යුතුයි - IMF</b></a> <code>12:00:00</code></li>
-    <li><a href="News/2026-12-04/125155-Colombo-Municipal-Council's-2027-Budget-Passed-by-Majority-V.md"><b>කොළඹ මහ නගර සභාවේ 2027 අයවැය වැඩි ඡන්දයෙන් සම්මත වෙයි</b></a> <code>11:37:47</code></li>
-    <li><a href="News/2026-12-04/125153-Ananda-Palitha-Ordered-Remanded-Until-the-11th.md"><b>ආනන්ද පාලිත 11 වැනිදා දක්වා රිමාන්ඩ් කිරීමට නියෝග</b></a> <code>11:28:57</code></li>
+    <li><a href="News/2026-12-04/125175-New-Utility-Vehicles-and-Machinery-Provided-to-Local-Governm.md"><b>වසර 13කට පසුව පළාත් පාලන ආයතනවලට නව උපයෝගීතා වාහන සහ යන්ත්‍රෝපකරණ ලබාදෙයි</b></a> <code>19:00:00</code></li>
+    <li><a href="News/2026-12-04/125173-Namal-Has-No-Pain-at-All-About-Being-Imprisoned-for-90-Days,.md"><b>දවස් 90 ක් සිරගතව ඉන්න එක ගැන නාමල්ට කිසිම වේදනාවක් නෑ, ඔහු හිතන්නේ ඒක ප්‍රබල අභියෝගයක් විදියටයි - පසන් කස්තුරි</b></a> <code>18:40:00</code></li>
+    <li><a href="News/2026-12-04/125166-To-Change-a-Society,-You-Have-to-Lift-the-Society-Up-a-Bit-a.md"><b>සමාජයක් වෙනස් කරන්න සමාජය පොඩ්ඩක් උස්සලා පොළොවේ ගහන්න ඕනේ, එතකොට තමයි කැළඹීමක් ඇති වෙන්නේ - ලාල්කාන්ත</b></a> <code>18:20:00</code></li>
+    <li><a href="News/2026-12-04/125174-A-Notice-to-Fishermen-to-Remain-Vigilant-in-View-of-the-Low-.md"><b>ගිනිකොනදිග බෙංගාල බොක්ක මුහුදු තීරයේ පවතින අඩු පීඩන කලාපය හමුවේ ධීවරයින්ට අවධානයෙන් සිටින ලෙස දැනුම් දීමක්</b></a> <code>17:40:00</code></li>
+    <li><a href="News/2026-12-04/125164-An-Order-to-the-Director-General-of-Forest-Conservation-and-.md"><b>වන සංරක්ෂණ අධ්‍යක්ෂ ජෙනරාල් ඇතුළු පාර්ශ්ව වෙත අධිකරණයට පැමිණ කරුණු දක්වන ලෙසට නියෝගයක්</b></a> <code>17:20:00</code></li>
   </ul>
 </details>
 
