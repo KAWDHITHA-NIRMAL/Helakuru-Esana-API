@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-03/125125-Record-El-Niño-conditions-may-persist-until-March-2027-World.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/El-Niño-t.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-04/125158-A-Special-Statement-From-Wasantha-Samarasinghe-Expressing-Re.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/wasantha-samara-sep.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>වාර්තාගත එල් නිනෝ තත්ත්වය 2027 මාර්තු දක්වා පැවතිය හැකියි - ලෝක කාලගුණ විද්‍යා සංවිධානය</h2>
-<p><i>Record El Niño conditions may persist until March 2027 - World Meteorological Organization</i></p>
+<h2>අලි සම්බන්ධව සිදු කළ කතාබහ පිිළිබඳව කණගාටුව පළ කරමින්, වසන්ත සමරසිංහගෙන් විශේෂ ප්‍රකාශයක්</h2>
+<p><i>A Special Statement From Wasantha Samarasinghe Expressing Regret Regarding the Conversation Held About Elephants</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-03&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=15%3A05%3A18&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-04&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=12%3A22%3A59&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=7&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=12&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-03/125125-Record-El-Niño-conditions-may-persist-until-March-2027-World.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-04/125158-A-Special-Statement-From-Wasantha-Samarasinghe-Expressing-Re.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-03/125126-GMOA-decides-to-launch-a-24-hour-token-strike-in-three-provi.md"><b>පළාත් තුනක හෙට පැය 24ක සංකේත වැඩවර්ජනයක් දියත් කිරීමට GMOA තීරණය කරයි</b></a> <code>14:12:41</code></li>
-    <li><a href="News/2026-12-03/125124-Sri-Lanka-has-made-some-progress-despite-economic-shocks-IMF.md"><b>ආර්ථික කම්පන මධ්‍යයේ වුවද ශ්‍රී ලංකාව යම් ප්‍රගතියක් අත්කර ගෙන තිබෙනවා - IMF</b></a> <code>13:34:12</code></li>
-    <li><a href="News/2026-12-03/125121-Sri-Lankan-marine-biologist-Asha-de-Vos-receives-UN-Champion.md"><b>ශ්‍රී ලාංකික සාගර ජීව විද්‍යාඥ Asha de Vos එක්සත් ජාතීන්ගේ Champions of the Earth ගෞරව සම්මානයට පාත්‍ර වෙයි</b></a> <code>12:49:13</code></li>
-    <li><a href="News/2026-12-03/125122-Body-of-13-year-old-student-who-fell-into-Brahmanagama-Maha-.md"><b>හෝමාගම, බ්‍රාහ්මණගම මහඇළට වැටී අතුරුදන් ව සිටි 13 හැවිරිදි සිසුවාගේ සිරුර සොයා ගැනේ</b></a> <code>12:32:10</code></li>
-    <li><a href="News/2026-12-03/125117-Speaker's-certificate-recorded-on-Foreign-Terrorist-Fighters.md"><b>විදේශීය ත්‍රස්තවාදී සටන්කරුවන් වැළැක්වීමේ පනත් කෙටුම්පතට කතානායකවරයාගේ සහතිකය සටහන් කෙරේ</b></a> <code>12:26:18</code></li>
+    <li><a href="News/2026-12-04/125150-Issuing-of-a-Special-Priority-Identity-Card-for-the-Differen.md"><b>ආබාධ සහිත ප්‍රජාව සඳහා විශේෂ ප්‍රමුඛතා හැඳුනුම්පතක් නිකුත් කිරීම සිදු කෙරේ</b></a> <code>12:20:00</code></li>
+    <li><a href="News/2026-12-04/125142-Letter-of-Intent-Signed-Between-Sri-Lanka-and-Indonesia-to-D.md"><b>ශ්‍රී ලංකාව සහ ඉන්දුනීසියාව අතර ආරක්ෂක සබඳතා වර්ධනය කර ගැනීමේ අභිප්‍රාය ලිපියකට අත්සන් තබයි</b></a> <code>12:10:00</code></li>
+    <li><a href="News/2026-12-04/125151-Inflation-of-9.4%-Is-a-Very-High-Value,-Action-Must-Be-Taken.md"><b>9.4% ක උද්ධමනය ඉතා ඉහළ අගයක්, එය අඩු කර ගැනීමට කටයුතු කළ යුතුයි - IMF</b></a> <code>12:00:00</code></li>
+    <li><a href="News/2026-12-04/125155-Colombo-Municipal-Council's-2027-Budget-Passed-by-Majority-V.md"><b>කොළඹ මහ නගර සභාවේ 2027 අයවැය වැඩි ඡන්දයෙන් සම්මත වෙයි</b></a> <code>11:37:47</code></li>
+    <li><a href="News/2026-12-04/125153-Ananda-Palitha-Ordered-Remanded-Until-the-11th.md"><b>ආනන්ද පාලිත 11 වැනිදා දක්වා රිමාන්ඩ් කිරීමට නියෝග</b></a> <code>11:28:57</code></li>
   </ul>
 </details>
 
