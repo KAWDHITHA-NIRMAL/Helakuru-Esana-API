@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-04/125170-Hundreds-of-Thousands-of-Farmers-in-This-Country-Have-Been-S.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/sajith-premadasa-parliment-2024.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-05/125178-Sri-Lanka-Wins-the-Women's-Team-Championship-at-the-9th-Worl.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/carrom-women.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>මේ රටේ ලක්ෂ සංඛ්‍යාත ගොවි ජනතාව, මේ ආණ්ඩුව විසින් පොළොවේ ගහලා තියෙන්නේ - සජිත්</h2>
-<p><i>Hundreds of Thousands of Farmers in This Country Have Been Slammed on the Ground by This Government - Sajith</i></p>
+<h2>9 වන ලෝක කැරම් ශූරතාවලියේ කාන්තා කණ්ඩායම් ශූරතාව ශ්‍රී ලංකාව දිනා ගනියි</h2>
+<p><i>Sri Lanka Wins the Women's Team Championship at the 9th World Carrom Championship</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-04&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=19%3A20%3A00&color=16a34a&style=flat-square" alt="Time" />
-  <img src="https://img.shields.io/static/v1?label=Category&message=Statements&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=58&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-05&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=08%3A40%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=37&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-04/125170-Hundreds-of-Thousands-of-Farmers-in-This-Country-Have-Been-S.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-05/125178-Sri-Lanka-Wins-the-Women's-Team-Championship-at-the-9th-Worl.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-05/125179-Kandy-Mahiyanganaya-Main-Road-Completely-Obstructed-Due-to-a.md"><b>ගල් පෙරළීමක් නිසා මහනුවර-මහියංගනය ප්‍රධාන මාර්ගය සම්පූර්ණයෙන්ම අවහිර වෙයි</b></a> <code>08:15:00</code></li>
+    <li><a href="News/2026-12-05/125177-Today-Is-the-12th-Day-of-the-Budget-Committee-Stage-Debate.md"><b>අයවැය කාරක සභා අවස්ථාවේ විවාදයේ 12 වැනි දිනය අදයි</b></a> <code>08:00:00</code></li>
+    <li><a href="News/2026-12-05/125176-Today's-weather-forecast.md"><b>අද කාලගුණ නිවේදනය</b></a> <code>07:25:00</code></li>
+    <li><a href="News/2026-12-04/125170-Hundreds-of-Thousands-of-Farmers-in-This-Country-Have-Been-S.md"><b>මේ රටේ ලක්ෂ සංඛ්‍යාත ගොවි ජනතාව, මේ ආණ්ඩුව විසින් පොළොවේ ගහලා තියෙන්නේ - සජිත්</b></a> <code>19:20:00</code></li>
     <li><a href="News/2026-12-04/125175-New-Utility-Vehicles-and-Machinery-Provided-to-Local-Governm.md"><b>වසර 13කට පසුව පළාත් පාලන ආයතනවලට නව උපයෝගීතා වාහන සහ යන්ත්‍රෝපකරණ ලබාදෙයි</b></a> <code>19:00:00</code></li>
-    <li><a href="News/2026-12-04/125173-Namal-Has-No-Pain-at-All-About-Being-Imprisoned-for-90-Days,.md"><b>දවස් 90 ක් සිරගතව ඉන්න එක ගැන නාමල්ට කිසිම වේදනාවක් නෑ, ඔහු හිතන්නේ ඒක ප්‍රබල අභියෝගයක් විදියටයි - පසන් කස්තුරි</b></a> <code>18:40:00</code></li>
-    <li><a href="News/2026-12-04/125166-To-Change-a-Society,-You-Have-to-Lift-the-Society-Up-a-Bit-a.md"><b>සමාජයක් වෙනස් කරන්න සමාජය පොඩ්ඩක් උස්සලා පොළොවේ ගහන්න ඕනේ, එතකොට තමයි කැළඹීමක් ඇති වෙන්නේ - ලාල්කාන්ත</b></a> <code>18:20:00</code></li>
-    <li><a href="News/2026-12-04/125174-A-Notice-to-Fishermen-to-Remain-Vigilant-in-View-of-the-Low-.md"><b>ගිනිකොනදිග බෙංගාල බොක්ක මුහුදු තීරයේ පවතින අඩු පීඩන කලාපය හමුවේ ධීවරයින්ට අවධානයෙන් සිටින ලෙස දැනුම් දීමක්</b></a> <code>17:40:00</code></li>
-    <li><a href="News/2026-12-04/125164-An-Order-to-the-Director-General-of-Forest-Conservation-and-.md"><b>වන සංරක්ෂණ අධ්‍යක්ෂ ජෙනරාල් ඇතුළු පාර්ශ්ව වෙත අධිකරණයට පැමිණ කරුණු දක්වන ලෙසට නියෝගයක්</b></a> <code>17:20:00</code></li>
   </ul>
 </details>
 
