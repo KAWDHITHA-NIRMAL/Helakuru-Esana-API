@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-06/125189-The-Election-Commission-has-been-informed-that-a-parliamenta.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/parliment-new-01[1].jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-06/125198-Nalanda-College-Colombo's-annual-Commerce-Day-ADVERTO-25-is-.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/1cklcv.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අර්චුනාගේ ඉල්ලා අස්වීමෙන් මන්ත්‍රී ධුරයක් පුරප්පාඩු වූ බව මැතිවරණ කොමිසමට දැනුම් දෙයි</h2>
-<p><i>The Election Commission has been informed that a parliamentary seat has become vacant due to Archuna's resignation.</i></p>
+<h2>කොළඹ නාලන්දා විද්‍යාලීය වාර්ෂික වාණිජ දිනය ADVERTO 25 අති උත්කර්ෂවත්ව පැවැත්වෙයි</h2>
+<p><i>Nalanda College Colombo's annual Commerce Day ADVERTO 25 is held with great pomp</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-06&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=08%3A05%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=15%3A59%3A49&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=7&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=0&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-06/125189-The-Election-Commission-has-been-informed-that-a-parliamenta.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-06/125198-Nalanda-College-Colombo's-annual-Commerce-Day-ADVERTO-25-is-.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-06/125188-Anojan-Sivarasa,-who-was-released-from-death-row-in-Saudi-Ar.md"><b>සෞදියේ මරණ දඬුවමින් නිදහස් වූ අනෝජන් සිවරාසා අද දිවයිනට පැමිණෙයි</b></a> <code>07:50:00</code></li>
-    <li><a href="News/2026-12-06/125187-Sri-Lanka-Cricket-Bill-passed.md"><b>ශ්‍රී ලංකා ක්‍රිකට් පනත් කෙටුම්පත සම්මත වෙයි</b></a> <code>07:35:00</code></li>
-    <li><a href="News/2026-12-06/125186-Today's-Meteorological-Statement.md"><b>අද කාලගුණ විද්‍යා නිවේදනය</b></a> <code>07:16:10</code></li>
-    <li><a href="News/2026-12-05/125185-Ramanathan-Archuna-resigns-as-Member-of-Parliament.md"><b>රාමනාදන් අර්චුනා පාර්ලිමේන්තු මන්ත්‍රී ධුරයෙන් ඉල්ලා අස්වෙයි</b></a> <code>15:10:56</code></li>
-    <li><a href="News/2026-12-05/125184-A-Special-Dengue-Control-Program-in-10-Districts-Starting-Fr.md"><b>දෙසැම්බර් 07 වැනිදා සිට දිස්ත්‍රික්ක 10 ක විශේෂ ඩෙංගු මර්දන වැඩසටහනක් - ජාතික ඩෙංගු මර්දන ඒකකය</b></a> <code>14:00:00</code></li>
+    <li><a href="News/2026-12-06/125196-Victoria-Reservoir-spill-gates-open-automatically.md"><b>වික්ටෝරියා ජලාශයේ වාන් දොරටු ස්වයංක්‍රීයව විවෘත වෙයි</b></a> <code>15:44:48</code></li>
+    <li><a href="News/2026-12-06/125195-Police-issue-special-instructions-to-ensure-public-safety-du.md"><b>උත්සව සහ නිවාඩු සමයේ මහජන ආරක්ෂාව තහවුරු කිරීමට පොලිසියෙන් විශේෂ උපදෙස් මාලාවක්</b></a> <code>15:29:47</code></li>
+    <li><a href="News/2026-12-06/125194-Discussions-with-eBay-to-boost-digital-exports-of-Sri-Lankan.md"><b>ශ්‍රී ලංකාවේ සුළු හා මධ්‍යම ප්‍රමාණයේ ව්‍යවසායකයින්ගේ ඩිජිටල් අපනයන ඉහළ නැංවීමට eBay සමාගම සමඟ සාකච්ඡා</b></a> <code>12:05:00</code></li>
+    <li><a href="News/2026-12-06/125193-Police-issue-guidelines-for-holding-music-concerts-during-th.md"><b>උත්සව සමයේ සංගීත සංදර්ශන පැවැත්වීම සඳහා පොලිසියෙන් මාර්ගෝපදේශ මාලාවක්</b></a> <code>11:08:41</code></li>
+    <li><a href="News/2026-12-06/125192-Anojan-Sivarasa-arrives-in-the-island.md"><b>අනෝජන් සිවරාසා දිවයිනට පැමිණෙයි</b></a> <code>08:47:33</code></li>
   </ul>
 </details>
 
