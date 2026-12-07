@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-07/125203-Today's-weather-forecast.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/weather-thumb-new-1[1].jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-07/125238-Reports-That-the-Low-Pressure-Area-Is-Moving-Towards-Sri-Lan.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/meril-mendis-k.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අද කාලගුණ නිවේදනය</h2>
-<p><i>Today's weather forecast</i></p>
+<h2>අඩු පීඩන කලාපය ශ්‍රී ලංකාව දෙසට පැමිණෙන බවට වන ප්‍රචාර අසත්‍යයි - ඉදිරි කාලගුණ තත්ත්වය ගැන දැනුම් දීමක්</h2>
+<p><i>Reports That the Low-Pressure Area Is Moving Towards Sri Lanka Are False - Department of Meteorology</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-07&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=06%3A35%3A00&color=16a34a&style=flat-square" alt="Time" />
-  <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=8&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=15%3A20%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Category&message=Statements&color=ea580c&style=flat-square" alt="Category" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=2&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-07/125203-Today's-weather-forecast.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-07/125238-Reports-That-the-Low-Pressure-Area-Is-Moving-Towards-Sri-Lan.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-06/125202-Rumesh-Tharanga-awarded-Rs.-125-million-prize-money.md"><b>රුමේෂ් තරංගට රුපියල් මිලියන 125ක ත්‍යාග මුදලක් පිරිනමයි</b></a> <code>21:47:21</code></li>
-    <li><a href="News/2026-12-06/125201-Flood-warning-issued-for-several-areas-along-the-Mahaweli-Ri.md"><b>මහවැලි ගඟ ආශ්‍රිත ප්‍රදේශ කිහිපයකට ගංවතුර අනතුරු ඇඟවීමක්</b></a> <code>19:06:26</code></li>
-    <li><a href="News/2026-12-06/125200-Rumesh-Tharanga-wins-gold-medal-at-National-Games,-setting-a.md"><b>නව තරග වාර්තාවක් තබමින් රුමේෂ් තරංග ජාතික මහා ක්‍රීඩා උලෙළේ රන් පදක්කම දිනාගනියි</b></a> <code>18:44:56</code></li>
-    <li><a href="News/2026-12-06/125197-Applications-for-the-Mahesh-Abeywickrama-Memorial-Debate-Tou.md"><b>තර්ක - මහේෂ් අබේවික්‍රම අනුස්මරණ විවාද තරගාවලිය 2027 සඳහා අයදුම්පත් භාර ගැනීම ඇරඹේ</b></a> <code>18:43:31</code></li>
-    <li><a href="News/2026-12-06/125199-Red-alert-issued-for-landslides-in-several-areas-of-Nuwara-E.md"><b>නුවරඑළියේ ප්‍රදේශ කිහිපයකට නායයෑමේ රතු නිවේදන</b></a> <code>17:26:30</code></li>
+    <li><a href="News/2026-12-07/125222-Suspect-arrested-in-connection-with-murder-that-occurred-dur.md"><b>කළුතර සංගීත සංදර්ශනයක් අතරතුරදී සිදු වූ ඝාතනයට සම්බන්ධ සැකකරුවෙකු අත්අඩංගුවට</b></a> <code>15:10:00</code></li>
+    <li><a href="News/2026-12-07/125237-Acting-President-of-the-Court-of-Appeal-Appointed.md"><b>වැඩබලන අභියාචනාධිකරණ සභාපතිවරයෙක් පත් කෙරේ</b></a> <code>15:07:49</code></li>
+    <li><a href="News/2026-12-07/125236-08-spill-gates-of-Deduru-Oya-Reservoir-opened-by-03-feet-eac.md"><b>දැදුරු ඔය ජලාශයේ වාන් දොරටු 08 ක් අඩි 03 බැගින් විවෘත කෙරේ</b></a> <code>14:55:41</code></li>
+    <li><a href="News/2026-12-07/125231-A-Request-in-Parliament-to-Recover-All-Monies-Paid-to-Former.md"><b>හිටපු මන්ත්‍රී අර්චුනාට ගෙවූ සියලු මුදල් නැවත අය කරගන්නා ලෙසට පාර්ලිමේන්තුවේදී ඉල්ලීමක්</b></a> <code>14:50:00</code></li>
+    <li><a href="News/2026-12-07/125232-Landslide-Red-Alerts-Issued-for-Several-Districts.md"><b>දිස්ත්‍රික්ක කිහිපයක් සඳහා නායයෑමේ රතු නිවේදන නිකුත් කෙරේ</b></a> <code>14:30:00</code></li>
   </ul>
 </details>
 
