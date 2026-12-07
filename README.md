@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-07/125238-Reports-That-the-Low-Pressure-Area-Is-Moving-Towards-Sri-Lan.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/meril-mendis-k.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-07/125251-Rumors-circulating-that-the-Ordinary-Level-examination-has-b.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/al-exam-students[1].jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අඩු පීඩන කලාපය ශ්‍රී ලංකාව දෙසට පැමිණෙන බවට වන ප්‍රචාර අසත්‍යයි - ඉදිරි කාලගුණ තත්ත්වය ගැන දැනුම් දීමක්</h2>
-<p><i>Reports That the Low-Pressure Area Is Moving Towards Sri Lanka Are False - Department of Meteorology</i></p>
+<h2>සාමාන්‍ය පෙළ විභාගය කල් දැමූ බවට පැතිරෙන ප්‍රචාර අසත්‍යයි - විභාග දෙපාර්තමේන්තුව</h2>
+<p><i>Rumors circulating that the Ordinary Level examination has been postponed are false - Department of Examinations</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-07&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=15%3A20%3A00&color=16a34a&style=flat-square" alt="Time" />
-  <img src="https://img.shields.io/static/v1?label=Category&message=Statements&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=2&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=22%3A01%3A59&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=53&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-07/125238-Reports-That-the-Low-Pressure-Area-Is-Moving-Towards-Sri-Lan.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-07/125251-Rumors-circulating-that-the-Ordinary-Level-examination-has-b.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-07/125222-Suspect-arrested-in-connection-with-murder-that-occurred-dur.md"><b>කළුතර සංගීත සංදර්ශනයක් අතරතුරදී සිදු වූ ඝාතනයට සම්බන්ධ සැකකරුවෙකු අත්අඩංගුවට</b></a> <code>15:10:00</code></li>
-    <li><a href="News/2026-12-07/125237-Acting-President-of-the-Court-of-Appeal-Appointed.md"><b>වැඩබලන අභියාචනාධිකරණ සභාපතිවරයෙක් පත් කෙරේ</b></a> <code>15:07:49</code></li>
-    <li><a href="News/2026-12-07/125236-08-spill-gates-of-Deduru-Oya-Reservoir-opened-by-03-feet-eac.md"><b>දැදුරු ඔය ජලාශයේ වාන් දොරටු 08 ක් අඩි 03 බැගින් විවෘත කෙරේ</b></a> <code>14:55:41</code></li>
-    <li><a href="News/2026-12-07/125231-A-Request-in-Parliament-to-Recover-All-Monies-Paid-to-Former.md"><b>හිටපු මන්ත්‍රී අර්චුනාට ගෙවූ සියලු මුදල් නැවත අය කරගන්නා ලෙසට පාර්ලිමේන්තුවේදී ඉල්ලීමක්</b></a> <code>14:50:00</code></li>
-    <li><a href="News/2026-12-07/125232-Landslide-Red-Alerts-Issued-for-Several-Districts.md"><b>දිස්ත්‍රික්ක කිහිපයක් සඳහා නායයෑමේ රතු නිවේදන නිකුත් කෙරේ</b></a> <code>14:30:00</code></li>
+    <li><a href="News/2026-12-07/125250-Spill-gates-of-Inginimitiya-and-Yan-Oya-reservoirs-opened.md"><b>ඉඟිනිමිටිය සහ යාන් ඔය ජලාශවල වාන් දොරටු විවෘත කෙරෙයි</b></a> <code>20:14:39</code></li>
+    <li><a href="News/2026-12-07/125249-New-examination-center-in-Manampitiya-for-Dimbulagala-OL-stu.md"><b>අයහපත් කාලගුණය හේතුවෙන් දිඹුලාගල සාමාන්‍ය පෙළ සිසුන්ට මනම්පිටියේ නව විභාග මධ්‍යස්ථානයක්</b></a> <code>19:57:12</code></li>
+    <li><a href="News/2026-12-07/125248-Minor-flood-warning-issued-for-several-areas-along-Deduru-Oy.md"><b>දැදුරු ඔය ආශ්‍රිත ප්‍රදේශ කිහිපයකට සුළු ගංවතුර තත්ත්වයක් ගැන අනතුරු ඇඟවීමක්</b></a> <code>19:44:36</code></li>
+    <li><a href="News/2026-12-07/125247-Sri-Lanka's-foreign-reserves-rise-to-$7.25-billion.md"><b>මෙරට විදෙස් සංචිතය ඩොලර් බිලියන 7.25ක් දක්වා ඉහළට</b></a> <code>19:40:48</code></li>
+    <li><a href="News/2026-12-07/125246-Embassy-issues-cyclone-warning-to-Americans-in-Sri-Lanka.md"><b>සුළි සුළං අවදානමක් ගැන ශ්‍රී ලංකාවේ සිටින ඇමෙරිකානු ජාතිකයන්ට තානාපති කාර්යාලයෙන් අනතුරු ඇඟවීම් නිකුත් කරයි</b></a> <code>19:24:59</code></li>
   </ul>
 </details>
 
