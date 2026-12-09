@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-08/125306-41-major-reservoirs-across-the-island-are-overflowing.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/daduru-archived.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-09/125321-Steps-Taken-to-Introduce-a-New-Insurance-Coverage-for-Dried-.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/dried-fish.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>දිවයින පුරා ප්‍රධාන ජලාශ 41 ක් වාන් දමයි</h2>
-<p><i>41 major reservoirs across the island are overflowing</i></p>
+<h2>කරවල සහ උම්බලකඩ නිෂ්පාදන සඳහා නව රක්ෂණාවරණයක් හඳුන්වා දීමට පියවර</h2>
+<p><i>Steps Taken to Introduce a New Insurance Coverage for Dried Fish and Maldive Fish Products</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-08&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=22%3A44%3A57&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-09&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=10%3A35%3A00&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=38&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=8&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-08/125306-41-major-reservoirs-across-the-island-are-overflowing.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-09/125321-Steps-Taken-to-Introduce-a-New-Insurance-Coverage-for-Dried-.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-08/125305-Deep-depression-develops-into-a-hurricane.md"><b>ගැඹුරු පීඩන අවපාතය සුළි කුණාටුවක් දක්වා වර්ධනය වෙයි</b></a> <code>22:34:34</code></li>
-    <li><a href="News/2026-12-08/125302-GMOA's-Demands-Are-an-Action-Driven-by-a-Political-Clique-Ra.md"><b>GMOA හි ඉල්ලීම්, වෘත්තීය ඉල්ලීම්වලට වඩා දේශපාලන කල්ලියක් විසින් මෙහෙයවන ක්‍රියාවක්, රෝගීන් ගැන සහකම්පනයක් තියෙන්න ඕනේ - සෞඛ්‍ය ඇමති</b></a> <code>20:00:00</code></li>
-    <li><a href="News/2026-12-08/125301-This-Is-Rumesh-Tharanga's-Off-Season;-Calling-Him-to-Throw-t.md"><b>මේ රුමේෂ් තරංගගේ off-season එක, ජනාධිපතිතුමා එනවා කියලා ජනාධිපතිතුමා ඉදිරියේ හෙල්ල විසි කිරීමට ඔහු කැඳවීම වැරදියි - ඩී.වී. චානක</b></a> <code>19:20:00</code></li>
-    <li><a href="News/2026-12-08/125295-Former-President-Mahinda's-official-residence-was-handed-ove.md"><b>හිටපු ජනපති මහින්දගේ නිල නිවස ඩිජිටල් අමාත්‍යංශයට පැවරුවා, එක පෑන් පහරින් අපි කරපු වැඩ - ශාන්ත පද්මකුමාර</b></a> <code>18:40:00</code></li>
-    <li><a href="News/2026-12-08/125304-Steps-taken-to-postpone-tomorrow's-and-the-day-after-tomorro.md"><b>අයහපත් කාලගුණය නිසා හෙට සහ අනිද්දා සාමාන්‍ය පෙළ විභාගය කල් දැමීමට පියවර</b></a> <code>18:15:11</code></li>
+    <li><a href="News/2026-12-09/125317-Anthropic-Imposes-Restrictions-on-New-Claude-AI-Models-Due-t.md"><b>සයිබර් ප්‍රහාර අවදානම නිසා Anthropic සමාගම විසින් නව Claude AI මාදිලිවලට සීමා පනවයි</b></a> <code>10:20:00</code></li>
+    <li><a href="News/2026-12-09/125319-Trailer-for-the-Newest-Harry-Potter-Series-Released.md"><b>Harry Potter අලුත්ම කතා මාලාවේ පූර්ව ප්‍රචාරක පටය එළිදක්වයි</b></a> <code>09:50:00</code></li>
+    <li><a href="News/2026-12-09/125315-Promotions-for-663-Personnel-in-Line-with-the-Navy-Anniversa.md"><b>නාවික හමුදා සංවත්සරයට සමගාමීව නිලධාරීන් 663 දෙනෙකුට උසස්වීම්</b></a> <code>09:46:27</code></li>
+    <li><a href="News/2026-12-09/125316-Ordinary-Level-Examination-Question-Papers-Kept-at-Coordinat.md"><b>සාමාන්‍ය පෙළ විභාග ප්‍රශ්න පත්‍ර විශේෂ ආරක්ෂාවක් යටතේ සම්බන්ධීකරණ මධ්‍යස්ථානවල රඳවා තැබේ</b></a> <code>09:45:00</code></li>
+    <li><a href="News/2026-12-09/125312-Highest-Rainfall-in-the-Past-24-Hours-Reported-from-Kandy-Ar.md"><b>ගත වූ පැය 24 ක කාලය තුළ වැඩිම වර්ෂාපතනය මහනුවර ප්‍රදේශයෙන් වාර්තා වෙයි</b></a> <code>09:35:00</code></li>
   </ul>
 </details>
 
