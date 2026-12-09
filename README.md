@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-09/125321-Steps-Taken-to-Introduce-a-New-Insurance-Coverage-for-Dried-.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/dried-fish.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-09/125351-President-confers-Supilpanna-Pranama-awards-on-7-outstanding.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/supilipanna-aword-l.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>කරවල සහ උම්බලකඩ නිෂ්පාදන සඳහා නව රක්ෂණාවරණයක් හඳුන්වා දීමට පියවර</h2>
-<p><i>Steps Taken to Introduce a New Insurance Coverage for Dried Fish and Maldive Fish Products</i></p>
+<h2>විශිෂ්ට පුරවැසියන් 7 කට ජනපතිගෙන් සුපිළිපන්න ප්‍රණාම සම්මාන</h2>
+<p><i>President confers Supilpanna Pranama awards on 7 outstanding citizens</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-09&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=10%3A35%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=19%3A45%3A59&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=8&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=47&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-09/125321-Steps-Taken-to-Introduce-a-New-Insurance-Coverage-for-Dried-.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-09/125351-President-confers-Supilpanna-Pranama-awards-on-7-outstanding.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-09/125317-Anthropic-Imposes-Restrictions-on-New-Claude-AI-Models-Due-t.md"><b>සයිබර් ප්‍රහාර අවදානම නිසා Anthropic සමාගම විසින් නව Claude AI මාදිලිවලට සීමා පනවයි</b></a> <code>10:20:00</code></li>
-    <li><a href="News/2026-12-09/125319-Trailer-for-the-Newest-Harry-Potter-Series-Released.md"><b>Harry Potter අලුත්ම කතා මාලාවේ පූර්ව ප්‍රචාරක පටය එළිදක්වයි</b></a> <code>09:50:00</code></li>
-    <li><a href="News/2026-12-09/125315-Promotions-for-663-Personnel-in-Line-with-the-Navy-Anniversa.md"><b>නාවික හමුදා සංවත්සරයට සමගාමීව නිලධාරීන් 663 දෙනෙකුට උසස්වීම්</b></a> <code>09:46:27</code></li>
-    <li><a href="News/2026-12-09/125316-Ordinary-Level-Examination-Question-Papers-Kept-at-Coordinat.md"><b>සාමාන්‍ය පෙළ විභාග ප්‍රශ්න පත්‍ර විශේෂ ආරක්ෂාවක් යටතේ සම්බන්ධීකරණ මධ්‍යස්ථානවල රඳවා තැබේ</b></a> <code>09:45:00</code></li>
-    <li><a href="News/2026-12-09/125312-Highest-Rainfall-in-the-Past-24-Hours-Reported-from-Kandy-Ar.md"><b>ගත වූ පැය 24 ක කාලය තුළ වැඩිම වර්ෂාපතනය මහනුවර ප්‍රදේශයෙන් වාර්තා වෙයි</b></a> <code>09:35:00</code></li>
+    <li><a href="News/2026-12-09/125347-EECon-2026-Fifth-International-Conference-on-Electrical-Engi.md"><b>EECon 2026 : පස්වන ජාත්‍යන්තර විදුලි ඉංජිනේරු සම්මන්ත්‍රණය දෙසැම්බර් 18 කොළඹ දී</b></a> <code>19:44:57</code></li>
+    <li><a href="News/2026-12-09/125340-Building-a-House-in-Colombo-While-Working-in-Colombo-is-Hard.md"><b>නිව්යෝර්ක් රස්සාව කරන කෙනෙක් නිව්යෝර්ක්වල ගෙයක් හදනවාට වඩා අමාරුයි, කොළඹ රස්සාවක් කරන කෙනෙක්ට කොළඹ ගෙයක් හදන එක - ප්‍රසාද් සිරිවර්ධන</b></a> <code>19:20:00</code></li>
+    <li><a href="News/2026-12-09/125345-Even-Mahinda-Who-Won-the-War-Had-to-Leave-After-Five-Years,-.md"><b>යුද්දේ දිනපු මහින්දටත් අවුරුදු පහෙන් යන්න වුනා, ගෝඨාභයත් අවුරුදු දෙකෙන් පැනලා ගියා, ඉතිහාසය කැරකෙනවා - එස්.එම්. මරික්කාර්</b></a> <code>18:40:00</code></li>
+    <li><a href="News/2026-12-09/125350-Two-suspects-in-the-Kavantissa-elephant-shooting-incident-re.md"><b>කාවන්තිස්ස හස්තියාට වෙඩි තැබීමේ සිද්ධියේ සැකකරුවන් දෙදෙනා ඇප මත මුදාහැරෙයි</b></a> <code>18:22:25</code></li>
+    <li><a href="News/2026-12-09/125341-What-is-the-76-Year-Curse-Did-Governments-Since-1947-Do-Ordi.md"><b>වසර 76 ක් සාපයක් වුනේ කොහෙද? 1947 ඉඳලා හිටපු ආණ්ඩු එසේ මෙසේ වැඩ ද කළේ? - මෛත්‍රීපාල සිරිසේන</b></a> <code>17:55:00</code></li>
   </ul>
 </details>
 
