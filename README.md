@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-10/125383-Former-Secretary-of-the-Siriliya-Saviya-Organization-arreste.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/arrested-woman-archived.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-11/125409-Nvidia's-stock-price-drops-again.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/nvidia-l.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>සිරිලිය සවිය සංවිධානයේ හිටපු ලේකම් අත්අඩංගුවට</h2>
-<p><i>Former Secretary of the Siriliya Saviya Organization arrested</i></p>
+<h2>Nvidia සමාගමේ කොටස් අගය යළි පහළට</h2>
+<p><i>Nvidia's stock price drops again</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-10&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=13%3A27%3A19&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-11&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=06%3A43%3A51&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=25&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=1&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-10/125383-Former-Secretary-of-the-Siriliya-Saviya-Organization-arreste.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-11/125409-Nvidia's-stock-price-drops-again.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-10/125381-Trial-of-Substandard-Antibody-Vaccine-Case-Against-Keheliya-.md"><b>කෙහෙළිය රඹුක්වැල්ලට එරෙහි බාල ප්‍රතිදේහ එන්නත් නඩුවේ විභාගය අවසන්, තීන්දුව ජනවාරි 29 වැනිදා ප්‍රකාශයට පත් කරයි</b></a> <code>13:16:15</code></li>
-    <li><a href="News/2026-12-10/125380-Namal-Rajapaksa-Brought-Before-Colombo-Three-Judge-High-Cour.md"><b>එයාර් බස් නඩුව සම්බන්ධයෙන්, නාමල් රාජපක්ෂ කොළඹ ත්‍රිපුද්ගල මහාධිකරණ විනිසුරු මඩුල්ල හමුවට රැගෙන එයි</b></a> <code>13:10:00</code></li>
-    <li><a href="News/2026-12-10/125373-Another-Sri-Lankan-troop-group-leaves-for-Haiti-anti-gang-op.md"><b>හයිටි කල්ලි මර්දන මෙහෙයුම් සඳහා තවත් ශ්‍රී ලාංකික භට කණ්ඩායමක් පිටත්ව යයි</b></a> <code>12:45:00</code></li>
-    <li><a href="News/2026-12-10/125379-Landslide-Warnings-Issued-for-07-Districts.md"><b>දිස්ත්‍රික්ක 07 කට නායයෑමේ අනතුරු ඇඟවීම් නිකුත් කරයි</b></a> <code>12:20:00</code></li>
-    <li><a href="News/2026-12-10/125374-Political-interference-in-cricket-administration-through-the.md"><b>නව ශ්‍රී ලංකා ක්‍රිකට් පනත හරහා ක්‍රිකට් පරිපාලනයට දේශපාලන ඇඟිලි ගැසීම් සිදු වනවා - එක්සත් ජාතික පක්ෂය</b></a> <code>12:15:00</code></li>
+    <li><a href="News/2026-12-11/125406-Gadi-Eisenkot-Appointed-as-New-Prime-Minister-of-Israel.md"><b>ඊශ්‍රායල නව අගමැති ලෙස Gadi Eisenkot පත්වෙයි</b></a> <code>06:24:36</code></li>
+    <li><a href="News/2026-12-11/125405-Ordinary-Level-Examination-Resumes-Starting-Today.md"><b>සාමාන්‍ය පෙළ විභාගය අද සිට යළි ආරම්භ වෙයි</b></a> <code>06:21:24</code></li>
+    <li><a href="News/2026-12-11/125403-An-announcement-regarding-today's-weather-conditions.md"><b>අද කාලගුණ තත්ත්වය සම්බන්ධයෙන් දැනුම්දීමක්</b></a> <code>05:54:17</code></li>
+    <li><a href="News/2026-12-10/125392-The-Younger-Generation-Thought-of-the-President-as-a-Futuris.md"><b>තරුණ පරම්පරාව ජනාධිපතිවරයා ගැන හිතුවේ Futuristic නායකයෙක් කියලා, ඒත් ක්‍රියාවෙන් ගල් යුගයේ පචෝරිස් කෙනෙක් - චතුර ගලප්පත්ති</b></a> <code>19:30:00</code></li>
+    <li><a href="News/2026-12-10/125402-Heavy-traffic-jam-due-to-a-road-collapse-near-the-Borella-D..md"><b>බොරැල්ල ඩී.එස්. වටරවුම ආසන්නයේ මාර්ගයේ ගිලා බැසීමක් හේතුවෙන් දැඩි රථවාහන තදබදයක්</b></a> <code>19:25:41</code></li>
   </ul>
 </details>
 
