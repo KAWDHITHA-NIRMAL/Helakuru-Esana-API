@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-11/125409-Nvidia's-stock-price-drops-again.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/nvidia-l.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-11/125446-Gazette-notification-making-TIN-number-mandatory-is-amended.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/tin-number.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>Nvidia සමාගමේ කොටස් අගය යළි පහළට</h2>
-<p><i>Nvidia's stock price drops again</i></p>
+<h2>TIN අංකය අනිවාර්ය කර තිබූ ගැසට් නිවේදනය සංශෝධනය කෙරේ</h2>
+<p><i>Gazette notification making TIN number mandatory is amended</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-11&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=06%3A43%3A51&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=21%3A11%3A48&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=1&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=137&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-11/125409-Nvidia's-stock-price-drops-again.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-11/125446-Gazette-notification-making-TIN-number-mandatory-is-amended.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-11/125406-Gadi-Eisenkot-Appointed-as-New-Prime-Minister-of-Israel.md"><b>ඊශ්‍රායල නව අගමැති ලෙස Gadi Eisenkot පත්වෙයි</b></a> <code>06:24:36</code></li>
-    <li><a href="News/2026-12-11/125405-Ordinary-Level-Examination-Resumes-Starting-Today.md"><b>සාමාන්‍ය පෙළ විභාගය අද සිට යළි ආරම්භ වෙයි</b></a> <code>06:21:24</code></li>
-    <li><a href="News/2026-12-11/125403-An-announcement-regarding-today's-weather-conditions.md"><b>අද කාලගුණ තත්ත්වය සම්බන්ධයෙන් දැනුම්දීමක්</b></a> <code>05:54:17</code></li>
-    <li><a href="News/2026-12-10/125392-The-Younger-Generation-Thought-of-the-President-as-a-Futuris.md"><b>තරුණ පරම්පරාව ජනාධිපතිවරයා ගැන හිතුවේ Futuristic නායකයෙක් කියලා, ඒත් ක්‍රියාවෙන් ගල් යුගයේ පචෝරිස් කෙනෙක් - චතුර ගලප්පත්ති</b></a> <code>19:30:00</code></li>
-    <li><a href="News/2026-12-10/125402-Heavy-traffic-jam-due-to-a-road-collapse-near-the-Borella-D..md"><b>බොරැල්ල ඩී.එස්. වටරවුම ආසන්නයේ මාර්ගයේ ගිලා බැසීමක් හේතුවෙන් දැඩි රථවාහන තදබදයක්</b></a> <code>19:25:41</code></li>
+    <li><a href="News/2026-12-11/125436-The-Public-Must-Condemn-Actions-Taken-by-Anura-to-Remove-Ind.md"><b>ඊළඟට ජනාධිපතිවරයා විය හැකි යැයි සිතන පුද්ගලයින් දේශපාලනයෙන් ඉවත් කිරීමට අනුර ගන්නා ක්‍රියාමාර්ග ජනතාව හෙළා දැකිය යුතුයි - සාගර</b></a> <code>20:00:00</code></li>
+    <li><a href="News/2026-12-11/125438-Claiming-Archchuna-Joined-Pohottuwa-Just-Because-He-Gave-an-.md"><b>අර්චුනා අනුරාධපුරේදී ආණ්ඩු විරෝධී කතාවක් කළ පලියට, එයා පොහොට්ටුවට එක්වුනා කියන එක අසාර්ථක ප්‍රචාරයක් - සංජීව එදිරිමාන්න</b></a> <code>19:30:00</code></li>
+    <li><a href="News/2026-12-11/125445-An-investigation-into-the-security-of-the-immigration-databa.md"><b>ආගමන විගමන දත්ත පද්ධතියේ ආරක්ෂාව පිළිබඳ විමර්ශනයක් ආරම්භ වෙයි</b></a> <code>19:27:13</code></li>
+    <li><a href="News/2026-12-11/125441-Rs.-100-Million-Revenue-Earned-from-Thriposha-Sales-Outlet-W.md"><b>ත්‍රිපෝෂ අලෙවිසැලෙන් රුපියල් මිලියන 100 ක ආදායමක් උපයලා තියෙනවා - වසන්ත සමරසිංහ</b></a> <code>19:00:00</code></li>
+    <li><a href="News/2026-12-11/125439-Algorithms-Used-on-Digital-Platforms,-Including-Apps-Used-in.md"><b>ප්‍රවාහන ක්ෂේත්‍රයේ භාවිත වන App ඇතුළුව, ඩිජිටල් වේදිකාවල භාවිත වන ඇල්ගොරිතම නියාමනය කළ යුතුයි - බිමල් රත්නායක</b></a> <code>18:40:00</code></li>
   </ul>
 </details>
 
