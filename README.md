@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-11/125446-Gazette-notification-making-TIN-number-mandatory-is-amended.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/tin-number.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-12/125456-Term-of-Select-Committee-Investigating-323-Containers-Extend.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/parliment-new-01[1].jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>TIN අංකය අනිවාර්ය කර තිබූ ගැසට් නිවේදනය සංශෝධනය කෙරේ</h2>
-<p><i>Gazette notification making TIN number mandatory is amended</i></p>
+<h2>කන්ටේනර් 323 පිළිබඳ විමර්ශනය කරන තේරීම් කාරක සභාවේ කාලය දීර්ඝ කරයි</h2>
+<p><i>Term of Select Committee Investigating 323 Containers Extended</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-11&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=21%3A11%3A48&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-12&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=11%3A30%3A00&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=137&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=60&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-11/125446-Gazette-notification-making-TIN-number-mandatory-is-amended.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-12/125456-Term-of-Select-Committee-Investigating-323-Containers-Extend.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-11/125436-The-Public-Must-Condemn-Actions-Taken-by-Anura-to-Remove-Ind.md"><b>ඊළඟට ජනාධිපතිවරයා විය හැකි යැයි සිතන පුද්ගලයින් දේශපාලනයෙන් ඉවත් කිරීමට අනුර ගන්නා ක්‍රියාමාර්ග ජනතාව හෙළා දැකිය යුතුයි - සාගර</b></a> <code>20:00:00</code></li>
-    <li><a href="News/2026-12-11/125438-Claiming-Archchuna-Joined-Pohottuwa-Just-Because-He-Gave-an-.md"><b>අර්චුනා අනුරාධපුරේදී ආණ්ඩු විරෝධී කතාවක් කළ පලියට, එයා පොහොට්ටුවට එක්වුනා කියන එක අසාර්ථක ප්‍රචාරයක් - සංජීව එදිරිමාන්න</b></a> <code>19:30:00</code></li>
-    <li><a href="News/2026-12-11/125445-An-investigation-into-the-security-of-the-immigration-databa.md"><b>ආගමන විගමන දත්ත පද්ධතියේ ආරක්ෂාව පිළිබඳ විමර්ශනයක් ආරම්භ වෙයි</b></a> <code>19:27:13</code></li>
-    <li><a href="News/2026-12-11/125441-Rs.-100-Million-Revenue-Earned-from-Thriposha-Sales-Outlet-W.md"><b>ත්‍රිපෝෂ අලෙවිසැලෙන් රුපියල් මිලියන 100 ක ආදායමක් උපයලා තියෙනවා - වසන්ත සමරසිංහ</b></a> <code>19:00:00</code></li>
-    <li><a href="News/2026-12-11/125439-Algorithms-Used-on-Digital-Platforms,-Including-Apps-Used-in.md"><b>ප්‍රවාහන ක්ෂේත්‍රයේ භාවිත වන App ඇතුළුව, ඩිජිටල් වේදිකාවල භාවිත වන ඇල්ගොරිතම නියාමනය කළ යුතුයි - බිමල් රත්නායක</b></a> <code>18:40:00</code></li>
+    <li><a href="News/2026-12-12/125455-Speaker-Endorses-Certificate-on-Sri-Lanka-Cricket-Bill.md"><b>ශ්‍රී ලංකා ක්‍රිකට් පනත් කෙටුම්පතට කථානායකවරයා සිය සහතිකය සටහන් කරයි</b></a> <code>10:50:00</code></li>
+    <li><a href="News/2026-12-12/125454-Kantalai-Seruwila-Main-Road-Completely-Closed-Due-to-Overflo.md"><b>මහවැලි ගඟ පිටාර ගැලීමෙන් කන්තලේ-සේරුවිල ප්‍රධාන මාර්ගය සම්පූර්ණයෙන්ම වැසෙයි</b></a> <code>10:40:00</code></li>
+    <li><a href="News/2026-12-12/125450-Colombo-Shopping-Festival-Continues-Today-as-Well.md"><b>Colombo Shopping Festival අදත් පැවැත්වෙයි</b></a> <code>10:30:00</code></li>
+    <li><a href="News/2026-12-12/125452-President-Instructs-to-Increase-Dry-Rations-Allowance-for-Di.md"><b>අවතැන් ජනතාවගේ වියළි ආහාර දීමනාව ඉහළ නැංවීමට ජනපතිගෙන් උපදෙස්</b></a> <code>09:15:00</code></li>
+    <li><a href="News/2026-12-12/125453-Adverse-Weather-Affects-86,000-People-Across-23-Districts.md"><b>අයහපත් කාලගුණයෙන් දිස්ත්‍රික්ක 23 ක පුද්ගලයින් 86,000කට පීඩා</b></a> <code>08:45:00</code></li>
   </ul>
 </details>
 
