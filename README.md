@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-13/125465-SL-vs-IND-1st-ODI-Sri-Lanka-win-the-toss.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/srilanka-vs-india-1st-odi-op.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-14/125485-Disruptions-Reported-in-Facebook,-WhatsApp,-and-Instagram-Se.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/facebook-whatsapp-archived.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>SL vs IND 1st ODI : කාසියේ වාසිය ශ්‍රී ලංකාවට</h2>
-<p><i>SL vs IND 1st ODI: Sri Lanka win the toss</i></p>
+<h2>Facebook, WhatsApp, සහ Instagram සේවාවලට බාධා එල්ල වී ඇති බව‍ට වාර්තා වෙයි</h2>
+<p><i>Disruptions Reported in Facebook, WhatsApp, and Instagram Services</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-13&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=13%3A43%3A46&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-14&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=10%3A12%3A05&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=94&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=87&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-13/125465-SL-vs-IND-1st-ODI-Sri-Lanka-win-the-toss.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-14/125485-Disruptions-Reported-in-Facebook,-WhatsApp,-and-Instagram-Se.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-13/125462-2-suspects-arrested-with-over-10-kilos-of-heroin-and-ice-in-.md"><b>හෝමාගමදී හෙරොයින් සහ අයිස් කිලෝ 10 කට අධික ප්‍රමාණයක් සමඟ සැකකරුවන් 2ක් අත්අඩංගුවට</b></a> <code>13:05:00</code></li>
-    <li><a href="News/2026-12-13/125461-Steps-to-provide-an-allowance-of-Rs.-20,000-to-farmers-culti.md"><b>යල කන්නයේ කුඹුරුවල තල වගා කරන ගොවීන්ට රුපියල් 20,000 ක දීමනාවක් ලබා දීමට පියවර</b></a> <code>12:00:00</code></li>
-    <li><a href="News/2026-12-13/125464-Certificate-from-the-Water-Supply-Board-regarding-the-qualit.md"><b>පානීය ජලයේ ප්‍රමිතිය පිළිබඳ ජල සම්පාදන මණ්ඩලයෙන්  සහතිකයක්</b></a> <code>11:03:01</code></li>
-    <li><a href="News/2026-12-13/125460-Colombo-Shopping-Festival-continues-for-the-third-day-today.md"><b>Colombo Shopping Festival අද තෙවන දිනටත් පැවැත්වෙයි</b></a> <code>10:05:00</code></li>
-    <li><a href="News/2026-12-13/125463-President-Anuradha-invited-as-the-chief-guest-at-the-2027-In.md"><b>2027 ඉන්දීය ජනරජ දින සැමරුමේ ප්‍රධාන ආරාධිතයා ලෙස ජනපති අනුරට ඇරයුම්</b></a> <code>09:21:26</code></li>
+    <li><a href="News/2026-12-14/125484-Parliamentary-Privileges-Committee-to-Meet-Today-to-Investig.md"><b>නව මන්ත්‍රීනි කෞෂල්‍යාගේ LTTE ප්‍රකාශය ගැන පරීක්ෂණයට පාර්ලිමේන්තු වරප්‍රසාද කාරක සභාව අද රැස්වෙයි</b></a> <code>10:06:57</code></li>
+    <li><a href="News/2026-12-14/125480-House-Belonging-to-Podi-Patty-Set-on-Fire.md"><b>අහුන්ගල්ලේ පොඩි පැටීගේ නිවසට ගිනි තබයි</b></a> <code>10:00:00</code></li>
+    <li><a href="News/2026-12-14/125483-Apple-is-preparing-to-launch-many-new-products-in-2027.md"><b>2027 වසරේදී Apple සමාගමෙන් නව නිෂ්පාදන රැසක් එළිදැක්වීමේ සූදානමක්</b></a> <code>09:57:25</code></li>
+    <li><a href="News/2026-12-14/125473-Grace-Period-for-Submitting-20252026-Income-Tax-Returns-Ends.md"><b>2025/2026 ආදායම් බදු වාර්තා ඉදිරිපත් කිරීමේ සහන කාලය අදින් අවසන්</b></a> <code>08:30:00</code></li>
+    <li><a href="News/2026-12-14/125475-Sri-Lanka-Advances-to-06th-Place-in-ICC-ODI-Rankings.md"><b>ශ්‍රී ලංකාව ICC එක්දින ශ්‍රේණිගත කිරීම්වල 06 වන ස්ථානය දක්වා ඉදිරියට</b></a> <code>07:45:00</code></li>
   </ul>
 </details>
 
