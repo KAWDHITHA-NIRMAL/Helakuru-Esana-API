@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-14/125485-Disruptions-Reported-in-Facebook,-WhatsApp,-and-Instagram-Se.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/facebook-whatsapp-archived.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-14/125510-100-Days-Since-Namal-Rajapaksa-Was-Imprisoned-Dayasiri-Jayas.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/dayasiri-video-iop.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>Facebook, WhatsApp, සහ Instagram සේවාවලට බාධා එල්ල වී ඇති බව‍ට වාර්තා වෙයි</h2>
-<p><i>Disruptions Reported in Facebook, WhatsApp, and Instagram Services</i></p>
+<h2>නාමල් රාජපක්ෂ සිරගත වෙලා දින 100 යි - දයාසිරි ජයසේකර</h2>
+<p><i>100 Days Since Namal Rajapaksa Was Imprisoned - Dayasiri Jayasekara</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-14&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=10%3A12%3A05&color=16a34a&style=flat-square" alt="Time" />
-  <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=87&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=19%3A40%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Category&message=Statements&color=ea580c&style=flat-square" alt="Category" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=147&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-14/125485-Disruptions-Reported-in-Facebook,-WhatsApp,-and-Instagram-Se.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-14/125510-100-Days-Since-Namal-Rajapaksa-Was-Imprisoned-Dayasiri-Jayas.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-14/125484-Parliamentary-Privileges-Committee-to-Meet-Today-to-Investig.md"><b>නව මන්ත්‍රීනි කෞෂල්‍යාගේ LTTE ප්‍රකාශය ගැන පරීක්ෂණයට පාර්ලිමේන්තු වරප්‍රසාද කාරක සභාව අද රැස්වෙයි</b></a> <code>10:06:57</code></li>
-    <li><a href="News/2026-12-14/125480-House-Belonging-to-Podi-Patty-Set-on-Fire.md"><b>අහුන්ගල්ලේ පොඩි පැටීගේ නිවසට ගිනි තබයි</b></a> <code>10:00:00</code></li>
-    <li><a href="News/2026-12-14/125483-Apple-is-preparing-to-launch-many-new-products-in-2027.md"><b>2027 වසරේදී Apple සමාගමෙන් නව නිෂ්පාදන රැසක් එළිදැක්වීමේ සූදානමක්</b></a> <code>09:57:25</code></li>
-    <li><a href="News/2026-12-14/125473-Grace-Period-for-Submitting-20252026-Income-Tax-Returns-Ends.md"><b>2025/2026 ආදායම් බදු වාර්තා ඉදිරිපත් කිරීමේ සහන කාලය අදින් අවසන්</b></a> <code>08:30:00</code></li>
-    <li><a href="News/2026-12-14/125475-Sri-Lanka-Advances-to-06th-Place-in-ICC-ODI-Rankings.md"><b>ශ්‍රී ලංකාව ICC එක්දින ශ්‍රේණිගත කිරීම්වල 06 වන ස්ථානය දක්වා ඉදිරියට</b></a> <code>07:45:00</code></li>
+    <li><a href="News/2026-12-14/125522-Kaushalya-Narendran-votes-in-favor-of-the-third-reading-of-t.md"><b>2027 අයවැය තෙවනවර කියවීමට කෞෂල්‍යා නරේන්ද්‍රන් පක්ෂව ඡන්දය ලබාදෙයි</b></a> <code>19:31:18</code></li>
+    <li><a href="News/2026-12-14/125521-The-third-reading-of-the-budget-is-passed-by-a-majority-vote.md"><b>අයවැය තෙවනවර කියවීම වැඩි ඡන්දයෙන් සම්මත වෙයි</b></a> <code>18:56:01</code></li>
+    <li><a href="News/2026-12-14/125518-Three-Including-Arjun-Aloysius-Remanded.md"><b>අර්ජුන් ඇලෝෂියස් ඇතුළු තිදෙනෙකු රිමාන්ඩ්</b></a> <code>18:50:00</code></li>
+    <li><a href="News/2026-12-14/125520-Although-Racism-May-Grant-Temporary-Power,-It-Is-Not-a-Long-.md"><b>ජාතිවාදයෙන් තාවකාලික බලයක් ලබා දුන්නාට, එය දිගුකාලීන දේශපාලන මෙවලමක් නෙවෙයි - ජනපති</b></a> <code>18:42:50</code></li>
+    <li><a href="News/2026-12-14/125512-GI-pipe-case-of-three-including-Keheliya-adjourned.md"><b>කෙහෙළිය ඇතුළු තිදෙනෙකුගේ GI පයිප්ප නඩුව කල් තබයි</b></a> <code>18:36:56</code></li>
   </ul>
 </details>
 
