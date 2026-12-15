@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-14/125510-100-Days-Since-Namal-Rajapaksa-Was-Imprisoned-Dayasiri-Jayas.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/dayasiri-video-iop.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-15/125564-Fresher-MP-Kaushalya's-Statement-is-a-Violation-of-the-Count.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/nalinda-jayathissa-medical-preess.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>නාමල් රාජපක්ෂ සිරගත වෙලා දින 100 යි - දයාසිරි ජයසේකර</h2>
-<p><i>100 Days Since Namal Rajapaksa Was Imprisoned - Dayasiri Jayasekara</i></p>
+<h2>නවක මන්ත්‍රීනි කෞෂල්‍යාගේ ප්‍රකාශය රටේ ව්‍යවස්ථාව උල්ලංඝනය කිරීමක් - කැබිනට් ප්‍රකාශක</h2>
+<p><i>Fresher MP Kaushalya's Statement is a Violation of the Country's Constitution - Cabinet Spokesperson</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-14&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=19%3A40%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-15&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=19%3A50%3A00&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Statements&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=147&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=55&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-14/125510-100-Days-Since-Namal-Rajapaksa-Was-Imprisoned-Dayasiri-Jayas.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-15/125564-Fresher-MP-Kaushalya's-Statement-is-a-Violation-of-the-Count.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-14/125522-Kaushalya-Narendran-votes-in-favor-of-the-third-reading-of-t.md"><b>2027 අයවැය තෙවනවර කියවීමට කෞෂල්‍යා නරේන්ද්‍රන් පක්ෂව ඡන්දය ලබාදෙයි</b></a> <code>19:31:18</code></li>
-    <li><a href="News/2026-12-14/125521-The-third-reading-of-the-budget-is-passed-by-a-majority-vote.md"><b>අයවැය තෙවනවර කියවීම වැඩි ඡන්දයෙන් සම්මත වෙයි</b></a> <code>18:56:01</code></li>
-    <li><a href="News/2026-12-14/125518-Three-Including-Arjun-Aloysius-Remanded.md"><b>අර්ජුන් ඇලෝෂියස් ඇතුළු තිදෙනෙකු රිමාන්ඩ්</b></a> <code>18:50:00</code></li>
-    <li><a href="News/2026-12-14/125520-Although-Racism-May-Grant-Temporary-Power,-It-Is-Not-a-Long-.md"><b>ජාතිවාදයෙන් තාවකාලික බලයක් ලබා දුන්නාට, එය දිගුකාලීන දේශපාලන මෙවලමක් නෙවෙයි - ජනපති</b></a> <code>18:42:50</code></li>
-    <li><a href="News/2026-12-14/125512-GI-pipe-case-of-three-including-Keheliya-adjourned.md"><b>කෙහෙළිය ඇතුළු තිදෙනෙකුගේ GI පයිප්ප නඩුව කල් තබයි</b></a> <code>18:36:56</code></li>
+    <li><a href="News/2026-12-15/125555-Happy-About-the-Budget-Being-Passed,-But-Sri-Lanka-Faces-a-S.md"><b>අයවැය සම්මත වීම ගැන සතුටුයි, නමුත් ඩොලර් ආර්ථිකය සම්බන්ධයෙන් ශ්‍රී ලංකාව බරපතළ අර්බුදයකට මුහුණ දී සිටිනවා - බන්දුල ගුණවර්ධන</b></a> <code>19:20:00</code></li>
+    <li><a href="News/2026-12-15/125554-The-Country-Has-Been-Collapsing-for-Two-Years,-the-Country-i.md"><b>අවුරුදු දෙකක් තිස්සේ රට කඩා වැටෙනවා, රට ගමන් කරමින් ඇත්තේ විනාශයට පමණයි - වජිර</b></a> <code>18:55:00</code></li>
+    <li><a href="News/2026-12-15/125553-Boasting-That-the-Treasury-is-Overflowing-with-Rupees-is-Not.md"><b>භාණ්ඩාගාරය රුපියල්වලින් පිරී ඉතිරී ඇති බවට පුරසාරම් දෙඩුව ද, එය ජයග්‍රහණයක් නොවෙයි - ජී.එල්. පීරිස්</b></a> <code>18:20:00</code></li>
+    <li><a href="News/2026-12-15/125563-Cabinet-Approval-to-Obtain-a-$98-Million-Loan-from-ADB-for-D.md"><b>ඩිජිටල් ආර්ථික සංවර්ධනය සඳහා ADB වෙතින් ඩොලර් මිලියන 98 ක ණයක් ලබා ගැනීමට කැබිනට් අනුමැතිය</b></a> <code>18:05:00</code></li>
+    <li><a href="News/2026-12-15/125561-Cabinet-Approval-to-Conduct-a-National-Preschool-Census-in-2.md"><b>2027 වසරේදී ජාතික පෙර පාසල් සංගණනයක් පැවැත්වීමට අමාත්‍ය මණ්ඩල අනුමැතිය</b></a> <code>17:55:00</code></li>
   </ul>
 </details>
 
