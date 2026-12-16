@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-16/125592-Matheesha-Pathirana-Bought-by-Mumbai-Indians-Team-for-28-Cro.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/matheesha-pathirana.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-16/125614-SL-vs-IND-2nd-ODI-India-win-by-96-runs.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/srilanka-vs-ind-2nd-odi-nn.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ඉන්දීය රුපියල් කෝටි 28කට මතීෂ පතිරණ මුම්බායි ඉන්දියන්ස් කණ්ඩායම විසින් මිලදී ගනී</h2>
-<p><i>Matheesha Pathirana Bought by Mumbai Indians Team for 28 Crore Indian Rupees</i></p>
+<h2>SL vs IND 2nd ODI : ඉන්දියාවට ලකුණු 96 ක ජයක්</h2>
+<p><i>SL vs IND 2nd ODI: India win by 96 runs</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-16&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=12%3A42%3A26&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=21%3A58%3A40&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=89&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=166&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-16/125592-Matheesha-Pathirana-Bought-by-Mumbai-Indians-Team-for-28-Cro.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-16/125614-SL-vs-IND-2nd-ODI-India-win-by-96-runs.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-16/125578-Maximum-Compensation-of-Rs.-100,000-Per-Hectare-for-Rain-Dam.md"><b>වැස්සෙන් හානි වූ වගා බිම්වලට හෙක්ටයාරයකට රුපියල් ලක්ෂයක උපරිම වන්දියක්</b></a> <code>12:35:00</code></li>
-    <li><a href="News/2026-12-16/125588-Police-issue-a-series-of-instructions-to-prevent-traffic-acc.md"><b>උත්සව සමයේ රිය අනතුරු වළක්වා ගැනීමට පොලිසියෙන් උපදෙස් මාලාවක් නිකුත් කරයි</b></a> <code>11:15:59</code></li>
-    <li><a href="News/2026-12-16/125587-Revision-Petition-Filed-by-Ravi-Karunanayake-and-Arjun-Aloys.md"><b>රවී කරුණානායක සහ අර්ජුන් ඇලෝසියස් විසින් අල්ලස් කොමිසමට එරෙහිව ගොනුකළ ප්‍රතිශෝධන පෙත්සම හෙට කැඳවීමට නියෝග</b></a> <code>10:59:09</code></li>
-    <li><a href="News/2026-12-16/125579-US-Court-Delivers-a-US$-370-Million-Verdict-Against-Sri-Lank.md"><b>ශ්‍රී ලංකාවට එරෙහිව, ඇමෙරිකානු ඩොලර් මිලියන 370 ක නඩු තීන්දුවක් ඇමෙරිකානු අධිකරණයෙන් ලබාදෙයි</b></a> <code>10:39:28</code></li>
-    <li><a href="News/2026-12-16/125581-Colombo-Shopping-Festival-continues-for-the-sixth-day-today.md"><b>Colombo Shopping Festival අද හයවන දිනයටත් පැවැත්වෙයි</b></a> <code>10:23:07</code></li>
+    <li><a href="News/2026-12-16/125613-SL-vs-IND-Wanindu-scores-a-half-century.md"><b>SL vs IND - වනිඳු අර්ධ ශතකයක් වාර්තා කරයි</b></a> <code>21:19:30</code></li>
+    <li><a href="News/2026-12-16/125612-SL-vs-IND-Dunith-Wellalage-scores-a-half-century.md"><b>SL vs IND - දුනිත් වෙල්ලාලගේ අර්ධ ශතකයක් වාර්තා කරයි</b></a> <code>20:46:20</code></li>
+    <li><a href="News/2026-12-16/125611-UPDATE-Two-earthquakes-reported-north-of-Hali-Ela-area.md"><b>UPDATE : හාලි-ඇල ප්‍රදේශයට උතුරින් භූ කම්පන දෙකක් වාර්තා වෙයි</b></a> <code>20:19:43</code></li>
+    <li><a href="News/2026-12-16/125610-Minor-earthquakes-reported-in-several-areas-including-Badull.md"><b>බදුල්ල, වලපනේ, මහියංගනය ඇතුළු ප්‍රදේශ කිහිපයක සුළු භූ චලන තත්ත්වයක් වාර්තා වෙයි</b></a> <code>20:00:33</code></li>
+    <li><a href="News/2026-12-16/125609-SL-vs-IND-Sri-Lanka-671-Overs-10.md"><b>SL vs IND - ශ්‍රී ලංකාව 67/1 Overs 10</b></a> <code>19:22:22</code></li>
   </ul>
 </details>
 
