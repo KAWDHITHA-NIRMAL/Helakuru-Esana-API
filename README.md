@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-15/125564-Fresher-MP-Kaushalya's-Statement-is-a-Violation-of-the-Count.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/nalinda-jayathissa-medical-preess.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-16/125592-Matheesha-Pathirana-Bought-by-Mumbai-Indians-Team-for-28-Cro.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/matheesha-pathirana.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>නවක මන්ත්‍රීනි කෞෂල්‍යාගේ ප්‍රකාශය රටේ ව්‍යවස්ථාව උල්ලංඝනය කිරීමක් - කැබිනට් ප්‍රකාශක</h2>
-<p><i>Fresher MP Kaushalya's Statement is a Violation of the Country's Constitution - Cabinet Spokesperson</i></p>
+<h2>ඉන්දීය රුපියල් කෝටි 28කට මතීෂ පතිරණ මුම්බායි ඉන්දියන්ස් කණ්ඩායම විසින් මිලදී ගනී</h2>
+<p><i>Matheesha Pathirana Bought by Mumbai Indians Team for 28 Crore Indian Rupees</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-15&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=19%3A50%3A00&color=16a34a&style=flat-square" alt="Time" />
-  <img src="https://img.shields.io/static/v1?label=Category&message=Statements&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=55&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-16&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=12%3A42%3A26&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=89&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-15/125564-Fresher-MP-Kaushalya's-Statement-is-a-Violation-of-the-Count.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-16/125592-Matheesha-Pathirana-Bought-by-Mumbai-Indians-Team-for-28-Cro.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-15/125555-Happy-About-the-Budget-Being-Passed,-But-Sri-Lanka-Faces-a-S.md"><b>අයවැය සම්මත වීම ගැන සතුටුයි, නමුත් ඩොලර් ආර්ථිකය සම්බන්ධයෙන් ශ්‍රී ලංකාව බරපතළ අර්බුදයකට මුහුණ දී සිටිනවා - බන්දුල ගුණවර්ධන</b></a> <code>19:20:00</code></li>
-    <li><a href="News/2026-12-15/125554-The-Country-Has-Been-Collapsing-for-Two-Years,-the-Country-i.md"><b>අවුරුදු දෙකක් තිස්සේ රට කඩා වැටෙනවා, රට ගමන් කරමින් ඇත්තේ විනාශයට පමණයි - වජිර</b></a> <code>18:55:00</code></li>
-    <li><a href="News/2026-12-15/125553-Boasting-That-the-Treasury-is-Overflowing-with-Rupees-is-Not.md"><b>භාණ්ඩාගාරය රුපියල්වලින් පිරී ඉතිරී ඇති බවට පුරසාරම් දෙඩුව ද, එය ජයග්‍රහණයක් නොවෙයි - ජී.එල්. පීරිස්</b></a> <code>18:20:00</code></li>
-    <li><a href="News/2026-12-15/125563-Cabinet-Approval-to-Obtain-a-$98-Million-Loan-from-ADB-for-D.md"><b>ඩිජිටල් ආර්ථික සංවර්ධනය සඳහා ADB වෙතින් ඩොලර් මිලියන 98 ක ණයක් ලබා ගැනීමට කැබිනට් අනුමැතිය</b></a> <code>18:05:00</code></li>
-    <li><a href="News/2026-12-15/125561-Cabinet-Approval-to-Conduct-a-National-Preschool-Census-in-2.md"><b>2027 වසරේදී ජාතික පෙර පාසල් සංගණනයක් පැවැත්වීමට අමාත්‍ය මණ්ඩල අනුමැතිය</b></a> <code>17:55:00</code></li>
+    <li><a href="News/2026-12-16/125578-Maximum-Compensation-of-Rs.-100,000-Per-Hectare-for-Rain-Dam.md"><b>වැස්සෙන් හානි වූ වගා බිම්වලට හෙක්ටයාරයකට රුපියල් ලක්ෂයක උපරිම වන්දියක්</b></a> <code>12:35:00</code></li>
+    <li><a href="News/2026-12-16/125588-Police-issue-a-series-of-instructions-to-prevent-traffic-acc.md"><b>උත්සව සමයේ රිය අනතුරු වළක්වා ගැනීමට පොලිසියෙන් උපදෙස් මාලාවක් නිකුත් කරයි</b></a> <code>11:15:59</code></li>
+    <li><a href="News/2026-12-16/125587-Revision-Petition-Filed-by-Ravi-Karunanayake-and-Arjun-Aloys.md"><b>රවී කරුණානායක සහ අර්ජුන් ඇලෝසියස් විසින් අල්ලස් කොමිසමට එරෙහිව ගොනුකළ ප්‍රතිශෝධන පෙත්සම හෙට කැඳවීමට නියෝග</b></a> <code>10:59:09</code></li>
+    <li><a href="News/2026-12-16/125579-US-Court-Delivers-a-US$-370-Million-Verdict-Against-Sri-Lank.md"><b>ශ්‍රී ලංකාවට එරෙහිව, ඇමෙරිකානු ඩොලර් මිලියන 370 ක නඩු තීන්දුවක් ඇමෙරිකානු අධිකරණයෙන් ලබාදෙයි</b></a> <code>10:39:28</code></li>
+    <li><a href="News/2026-12-16/125581-Colombo-Shopping-Festival-continues-for-the-sixth-day-today.md"><b>Colombo Shopping Festival අද හයවන දිනයටත් පැවැත්වෙයි</b></a> <code>10:23:07</code></li>
   </ul>
 </details>
 
