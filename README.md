@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-17/125632-Colombo-Shopping-Festival-continues-for-the-seventh-day-toda.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/colombo-shopping-fest.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-17/125642-Digital-payment-methods-are-safer-than-keeping-banknotes-Dep.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/eranga-weerarathne-lkv.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>Colombo Shopping Festival අද හත්වන දිනයටත් පැවැත්වෙයි</h2>
-<p><i>Colombo Shopping Festival continues for the seventh day today</i></p>
+<h2>මුදල් නෝට්ටු ළඟ තබා ගැනීමට වඩා ඩිජිටල් ගෙවීම් ක්‍රමවේදය ආරක්ෂිතයි - නියෝජ්‍ය අමාත්‍ය එරංග වීරරත්න</h2>
+<p><i>Digital payment methods are safer than keeping banknotes - Deputy Minister Eranga Weeraratne</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-17&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=11%3A31%3A10&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=17%3A45%3A00&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=3&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=76&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-17/125632-Colombo-Shopping-Festival-continues-for-the-seventh-day-toda.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-17/125642-Digital-payment-methods-are-safer-than-keeping-banknotes-Dep.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-17/125631-Orders-to-call-the-petition-against-providing-biometric-data.md"><b>ඩිජිටල් හැඳුනුම්පතට අදාළ ජෛව මිතික දත්ත ඉන්දියානු සමාගමකට ලබා දීමට එරෙහි පෙත්සම මාර්තු 2 කැඳවීමට නියෝග</b></a> <code>11:26:54</code></li>
-    <li><a href="News/2026-12-17/125630-Former-treasurer-of-the-Siriyaliya-Saviya-organization-arres.md"><b>සිරියලිය සවිය සංවිධානයේ හිටපු භාණ්ඩාගාරික අත්අඩංගුවට</b></a> <code>11:21:05</code></li>
-    <li><a href="News/2026-12-17/125626-40%-of-road-accidents-in-the-country-are-revealed-to-be-moto.md"><b>මෙරට සිදු වන රිය අනතුරුවලින් 40%ක් යතුරුපැදි අනතුරු බවට අනාවරණය වෙයි</b></a> <code>11:20:00</code></li>
-    <li><a href="News/2026-12-17/125629-Kehel-Baddara-withdraws-petition-filed-against-Padme's-deten.md"><b>කෙහෙල් බද්දර පද්මේ රඳවා තබා ගැනීමට එරෙහිව ගොනු කළ පෙත්සමක් ඉල්ලා අස් කර ගනියි</b></a> <code>11:12:03</code></li>
-    <li><a href="News/2026-12-17/125625-Steps-to-commence-electric-train-project-in-2027-at-a-cost-o.md"><b>රුපියල් බිලියන 600 ක වියදමින් විදුලි දුම්රිය ව්‍යාපෘතිය 2027 දී ඇරඹීමට පියවර</b></a> <code>11:00:00</code></li>
+    <li><a href="News/2026-12-17/125644-Treasurer-of-Siriliya-Saviya-organization-remanded-until-29.md"><b>සිරිලිය සවිය සංවිධානයේ භාණ්ඩාගාරික 29 දක්වා රිමාන්ඩ්</b></a> <code>16:30:00</code></li>
+    <li><a href="News/2026-12-17/125643-26-luxury-vehicles-worth-Rs.-5-billion-seized-by-the-Terrori.md"><b>රුපියල් බිලියන 5 ක සුඛෝපභෝගී වාහන 26 ක් ත්‍රස්ත විමර්ශන කොට්ඨාස භාරයට</b></a> <code>15:49:53</code></li>
+    <li><a href="News/2026-12-17/125637-Mervyn-Silva's-disproportionate-assets-case-adjourned-to-Jan.md"><b>මර්වින් සිල්වාගේ අයථා වත්කම් නඩුව ජනවාරි 26 වැනිදාට කල් තබයි</b></a> <code>15:40:58</code></li>
+    <li><a href="News/2026-12-17/125641-Impeachment-against-Philippine-Vice-President-approved-on-ch.md"><b>අයථා ලෙස වත්කම් රැස් කිරීමේ චෝදනාව මත පිලිපීන උප ජනාධිපතිනිට එරෙහි දෝෂාභියෝගය සම්මත වෙයි</b></a> <code>15:20:52</code></li>
+    <li><a href="News/2026-12-17/125640-Three-arrested-for-kidnapping-and-assaulting-a-16-year-old-c.md"><b>16 හැවිරිදි දරුවෙකු පැහැරගෙන විත් පහර දීම සම්බන්ධයෙන් තිදෙනෙක් අත්අඩංගුවට</b></a> <code>15:04:52</code></li>
   </ul>
 </details>
 
