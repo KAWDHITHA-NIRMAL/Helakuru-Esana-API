@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-16/125614-SL-vs-IND-2nd-ODI-India-win-by-96-runs.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/srilanka-vs-ind-2nd-odi-nn.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-17/125632-Colombo-Shopping-Festival-continues-for-the-seventh-day-toda.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/colombo-shopping-fest.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>SL vs IND 2nd ODI : ඉන්දියාවට ලකුණු 96 ක ජයක්</h2>
-<p><i>SL vs IND 2nd ODI: India win by 96 runs</i></p>
+<h2>Colombo Shopping Festival අද හත්වන දිනයටත් පැවැත්වෙයි</h2>
+<p><i>Colombo Shopping Festival continues for the seventh day today</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-16&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=21%3A58%3A40&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-17&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=11%3A31%3A10&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=177&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=3&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-16/125614-SL-vs-IND-2nd-ODI-India-win-by-96-runs.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-17/125632-Colombo-Shopping-Festival-continues-for-the-seventh-day-toda.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-16/125613-SL-vs-IND-Wanindu-scores-a-half-century.md"><b>SL vs IND - වනිඳු අර්ධ ශතකයක් වාර්තා කරයි</b></a> <code>21:19:30</code></li>
-    <li><a href="News/2026-12-16/125612-SL-vs-IND-Dunith-Wellalage-scores-a-half-century.md"><b>SL vs IND - දුනිත් වෙල්ලාලගේ අර්ධ ශතකයක් වාර්තා කරයි</b></a> <code>20:46:20</code></li>
-    <li><a href="News/2026-12-16/125611-UPDATE-Two-earthquakes-reported-north-of-Hali-Ela-area.md"><b>UPDATE : හාලි-ඇල ප්‍රදේශයට උතුරින් භූ කම්පන දෙකක් වාර්තා වෙයි</b></a> <code>20:19:43</code></li>
-    <li><a href="News/2026-12-16/125610-Minor-earthquakes-reported-in-several-areas-including-Badull.md"><b>බදුල්ල, වලපනේ, මහියංගනය ඇතුළු ප්‍රදේශ කිහිපයක සුළු භූ චලන තත්ත්වයක් වාර්තා වෙයි</b></a> <code>20:00:33</code></li>
-    <li><a href="News/2026-12-16/125609-SL-vs-IND-Sri-Lanka-671-Overs-10.md"><b>SL vs IND - ශ්‍රී ලංකාව 67/1 Overs 10</b></a> <code>19:22:22</code></li>
+    <li><a href="News/2026-12-17/125631-Orders-to-call-the-petition-against-providing-biometric-data.md"><b>ඩිජිටල් හැඳුනුම්පතට අදාළ ජෛව මිතික දත්ත ඉන්දියානු සමාගමකට ලබා දීමට එරෙහි පෙත්සම මාර්තු 2 කැඳවීමට නියෝග</b></a> <code>11:26:54</code></li>
+    <li><a href="News/2026-12-17/125630-Former-treasurer-of-the-Siriyaliya-Saviya-organization-arres.md"><b>සිරියලිය සවිය සංවිධානයේ හිටපු භාණ්ඩාගාරික අත්අඩංගුවට</b></a> <code>11:21:05</code></li>
+    <li><a href="News/2026-12-17/125626-40%-of-road-accidents-in-the-country-are-revealed-to-be-moto.md"><b>මෙරට සිදු වන රිය අනතුරුවලින් 40%ක් යතුරුපැදි අනතුරු බවට අනාවරණය වෙයි</b></a> <code>11:20:00</code></li>
+    <li><a href="News/2026-12-17/125629-Kehel-Baddara-withdraws-petition-filed-against-Padme's-deten.md"><b>කෙහෙල් බද්දර පද්මේ රඳවා තබා ගැනීමට එරෙහිව ගොනු කළ පෙත්සමක් ඉල්ලා අස් කර ගනියි</b></a> <code>11:12:03</code></li>
+    <li><a href="News/2026-12-17/125625-Steps-to-commence-electric-train-project-in-2027-at-a-cost-o.md"><b>රුපියල් බිලියන 600 ක වියදමින් විදුලි දුම්රිය ව්‍යාපෘතිය 2027 දී ඇරඹීමට පියවර</b></a> <code>11:00:00</code></li>
   </ul>
 </details>
 
