@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-17/125645-A-new-digital-platform-called-SOMIWAVE-to-take-Sri-Lankan-en.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/somiwave-app.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-18/125647-Discussion-Held-Under-the-Patronage-of-the-President-Regardi.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/gangarama-akd.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ශ්‍රී ලාංකීය විනෝදාස්වාදය ලෝකයට ගෙන යාමට SOMIWAVE නමින් නව ඩිජිටල් වේදිකාවක්</h2>
-<p><i>A new digital platform called SOMIWAVE to take Sri Lankan entertainment to the world</i></p>
+<h2>හුණුපිටිය ගංගාරාමයේ Temple City ව්‍යාපෘතිය පිළිබඳ සාකච්ඡාවක් ජනපති ප්‍රධානත්වයෙන් පැවැත්වේ</h2>
+<p><i>Discussion Held Under the Patronage of the President Regarding the Hunupitiya Gangaramaya Temple City Project</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-17&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=21%3A30%3A49&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-18&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=07%3A10%3A00&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=28&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=1&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-17/125645-A-new-digital-platform-called-SOMIWAVE-to-take-Sri-Lankan-en.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-18/125647-Discussion-Held-Under-the-Patronage-of-the-President-Regardi.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-18/125646-Today's-weather-forecast.md"><b>අද කාලගුණ නිවේදනය</b></a> <code>06:21:46</code></li>
+    <li><a href="News/2026-12-17/125645-A-new-digital-platform-called-SOMIWAVE-to-take-Sri-Lankan-en.md"><b>ශ්‍රී ලාංකීය විනෝදාස්වාදය ලෝකයට ගෙන යාමට SOMIWAVE නමින් නව ඩිජිටල් වේදිකාවක්</b></a> <code>21:30:49</code></li>
     <li><a href="News/2026-12-17/125642-Digital-payment-methods-are-safer-than-keeping-banknotes-Dep.md"><b>මුදල් නෝට්ටු ළඟ තබා ගැනීමට වඩා ඩිජිටල් ගෙවීම් ක්‍රමවේදය ආරක්ෂිතයි - නියෝජ්‍ය අමාත්‍ය එරංග වීරරත්න</b></a> <code>17:45:00</code></li>
     <li><a href="News/2026-12-17/125644-Treasurer-of-Siriliya-Saviya-organization-remanded-until-29.md"><b>සිරිලිය සවිය සංවිධානයේ භාණ්ඩාගාරික 29 දක්වා රිමාන්ඩ්</b></a> <code>16:30:00</code></li>
     <li><a href="News/2026-12-17/125643-26-luxury-vehicles-worth-Rs.-5-billion-seized-by-the-Terrori.md"><b>රුපියල් බිලියන 5 ක සුඛෝපභෝගී වාහන 26 ක් ත්‍රස්ත විමර්ශන කොට්ඨාස භාරයට</b></a> <code>15:49:53</code></li>
-    <li><a href="News/2026-12-17/125637-Mervyn-Silva's-disproportionate-assets-case-adjourned-to-Jan.md"><b>මර්වින් සිල්වාගේ අයථා වත්කම් නඩුව ජනවාරි 26 වැනිදාට කල් තබයි</b></a> <code>15:40:58</code></li>
-    <li><a href="News/2026-12-17/125641-Impeachment-against-Philippine-Vice-President-approved-on-ch.md"><b>අයථා ලෙස වත්කම් රැස් කිරීමේ චෝදනාව මත පිලිපීන උප ජනාධිපතිනිට එරෙහි දෝෂාභියෝගය සම්මත වෙයි</b></a> <code>15:20:52</code></li>
   </ul>
 </details>
 
