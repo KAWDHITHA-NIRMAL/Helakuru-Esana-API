@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-19/125694-SL-vs-IND-India-win-by-9-wickets.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/sl-ind-2026-odi3.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-20/125695-Today's-weather-forecast.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/weather-thumb-new-1[1].jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>SL vs IND - ඉන්දියාවට කඩුලු 9 ක ජයක්</h2>
-<p><i>SL vs IND - India win by 9 wickets</i></p>
+<h2>අද කාලගුණ නිවේදනය</h2>
+<p><i>Today's weather forecast</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-19&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=21%3A54%3A41&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-20&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=07%3A16%3A36&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=110&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=17&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-19/125694-SL-vs-IND-India-win-by-9-wickets.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-20/125695-Today's-weather-forecast.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-19/125694-SL-vs-IND-India-win-by-9-wickets.md"><b>SL vs IND - ඉන්දියාවට කඩුලු 9 ක ජයක්</b></a> <code>21:54:41</code></li>
     <li><a href="News/2026-12-19/125693-Sri-Lanka-wins-Asian-Rugby-Under-19-Championship.md"><b>ආසියානු රග්බි වයස අවුරුදු 19 න් පහළ ශූරතාව හිමිකර ගැනීමට ශ්‍රී ලංකාව සමත්වෙයි</b></a> <code>18:38:09</code></li>
     <li><a href="News/2026-12-19/125692-SL-vs-IND-India-set-a-target-of-312-runs.md"><b>SL vs IND - ඉන්දියාවට ලකුණු 312 ක ඉලක්කයක්</b></a> <code>17:42:31</code></li>
     <li><a href="News/2026-12-19/125691-SL-vs-IND-Kusal-Mendis-scores-a-century.md"><b>SL vs IND - කුසල් මෙන්ඩිස් ශතකයක් වාර්තා කරයි</b></a> <code>17:30:17</code></li>
     <li><a href="News/2026-12-19/125690-SL-vs-IND-Pathum-scores-a-half-century.md"><b>SL vs IND - පැතුම් අර්ධ ශතකයක් වාර්තා කරයි</b></a> <code>15:03:21</code></li>
-    <li><a href="News/2026-12-19/125689-SL-vs-IND-3rd-ODI-India-Wins-the-Toss.md"><b>SL vs IND 3rd ODI : කාසියේ වාසිය ඉන්දියාවට</b></a> <code>13:33:11</code></li>
   </ul>
 </details>
 
