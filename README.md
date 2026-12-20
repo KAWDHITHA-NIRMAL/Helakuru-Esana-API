@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-20/125695-Today's-weather-forecast.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/weather-thumb-new-1[1].jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-20/125703-SL-vs-IND-WU19-Sri-Lanka-win-the-toss.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/asia-u19-women.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අද කාලගුණ නිවේදනය</h2>
-<p><i>Today's weather forecast</i></p>
+<h2>SL vs IND WU19 : කාසියේ වාසිය ශ්‍රී ලංකාවට</h2>
+<p><i>SL vs IND WU19: Sri Lanka win the toss</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-20&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=07%3A16%3A36&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=13%3A54%3A35&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=17&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=0&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-20/125695-Today's-weather-forecast.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-20/125703-SL-vs-IND-WU19-Sri-Lanka-win-the-toss.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-19/125694-SL-vs-IND-India-win-by-9-wickets.md"><b>SL vs IND - ඉන්දියාවට කඩුලු 9 ක ජයක්</b></a> <code>21:54:41</code></li>
-    <li><a href="News/2026-12-19/125693-Sri-Lanka-wins-Asian-Rugby-Under-19-Championship.md"><b>ආසියානු රග්බි වයස අවුරුදු 19 න් පහළ ශූරතාව හිමිකර ගැනීමට ශ්‍රී ලංකාව සමත්වෙයි</b></a> <code>18:38:09</code></li>
-    <li><a href="News/2026-12-19/125692-SL-vs-IND-India-set-a-target-of-312-runs.md"><b>SL vs IND - ඉන්දියාවට ලකුණු 312 ක ඉලක්කයක්</b></a> <code>17:42:31</code></li>
-    <li><a href="News/2026-12-19/125691-SL-vs-IND-Kusal-Mendis-scores-a-century.md"><b>SL vs IND - කුසල් මෙන්ඩිස් ශතකයක් වාර්තා කරයි</b></a> <code>17:30:17</code></li>
-    <li><a href="News/2026-12-19/125690-SL-vs-IND-Pathum-scores-a-half-century.md"><b>SL vs IND - පැතුම් අර්ධ ශතකයක් වාර්තා කරයි</b></a> <code>15:03:21</code></li>
+    <li><a href="News/2026-12-20/125702-Bank-of-Maharashtra-in-India-defrauded-of-925-million-Indian.md"><b>ඉන්දියාවේ මහාරාෂ්ට්‍ර බැංකුවට එල්ලවූ සයිබර් ප්‍රහාරයකින් ඉන්දීය රුපියල් කෝටි 92.5ක් වංචා කරයි</b></a> <code>13:36:45</code></li>
+    <li><a href="News/2026-12-20/125701-Weather-warning-issued-for-14-districts-regarding-heavy-rain.md"><b>දිස්ත්‍රික්ක 14 කට තද වැසි ගැන කාලගුණයෙන් අනතුරු ඇඟවීමේ නිවේදනයක්</b></a> <code>13:07:52</code></li>
+    <li><a href="News/2026-12-20/125700-The-Consumer-Affairs-Authority-carries-out-66-special-raids-.md"><b>සුපිරි වෙළෙඳසැල් ඉලක්ක කර ගනිමින් පාරිභෝගික සේවා අධිකාරිය විශේෂ වැටලීම් 66 ක් සිදුකෙරේ</b></a> <code>12:01:11</code></li>
+    <li><a href="News/2026-12-20/125699-Project-successfully-completes-with-75,000-seeds-air-dropped.md"><b>අක්කර 132 කට ගුවනින් බීජ 75,000 ක් විසුරවා හැරීමේ ව්‍යාපෘතිය සාර්ථකව අවසන් කරයි</b></a> <code>10:40:00</code></li>
+    <li><a href="News/2026-12-20/125698-Special-notice-from-the-Meteorological-Department-to-the-fis.md"><b>ධීවර හා නාවික ප්‍රජාවට කාලගුණ විද්‍යා දෙපාර්තමේන්තුවෙන් විශේෂ දැනුම්දීමක්</b></a> <code>09:30:00</code></li>
   </ul>
 </details>
 
