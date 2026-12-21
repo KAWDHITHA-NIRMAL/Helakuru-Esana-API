@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-21/125719-ETC-electronic-payment-service-expanded-to-Kadawatha-Interch.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/etc-kadawatha-d.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-21/125727-2026-GCE-Advanced-Level-Examination-Results-Released.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/exam-re.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ETC ඉලෙක්ට්‍රොනික ගෙවීම් සේවාව කඩවත අන්තර් හුවමාරුව දක්වා පුළුල් කෙරේ</h2>
-<p><i>ETC electronic payment service expanded to Kadawatha Interchange</i></p>
+<h2>2026 අ.පො.ස. උසස් පෙළ විභාග ප්‍රතිඵල නිකුත් කරයි</h2>
+<p><i>2026 GCE Advanced Level Examination Results Released</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-21&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=12%3A54%3A22&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=21%3A42%3A48&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=0&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=78&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-21/125719-ETC-electronic-payment-service-expanded-to-Kadawatha-Interch.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-21/125727-2026-GCE-Advanced-Level-Examination-Results-Released.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-21/125716-Meteorological-Department-issues-red-alert-regarding-low-pre.md"><b>අඩු පීඩන කලාපය ගැන කාලගුණ විද්‍යා දෙපාර්තමේන්තුවෙන් රතු නිවේදනයක්</b></a> <code>12:44:29</code></li>
-    <li><a href="News/2026-12-21/125717-Rohitha-Abeygunawardena's-daughter-leaves-the-Bribery-Commis.md"><b>රෝහිත අබේගුණවර්ධනගේ දියණිය අල්ලස් කොමිසමෙන් පිටව යයි</b></a> <code>12:31:14</code></li>
-    <li><a href="News/2026-12-21/125715-Rhythm-of-Lanka-–-Cultural-Homecoming-2026-cultural-festival.md"><b>Rhythm of Lanka – Cultural Homecoming 2026 සංස්කෘතික උලෙළ උත්කර්ෂවත්ව පැවැත්වෙයි</b></a> <code>12:18:41</code></li>
-    <li><a href="News/2026-12-21/125713-Ship-carrying-3900-metric-tons-of-gas-arrives-in-the-island.md"><b>මෙට්‍රික් ටොන් 3900 ක ගෑස් රැගත් නෞකාවක් දිවයිනට</b></a> <code>12:00:00</code></li>
-    <li><a href="News/2026-12-21/125714-Tomorrow-will-be-the-shortest-day-and-longest-night-of-the-y.md"><b>Winter solstice හේතුවෙන් හෙට වසරේ කෙටිම දිනය සහ දිගුම රාත්‍රිය ශ්‍රී ලංකාවට</b></a> <code>11:51:07</code></li>
+    <li><a href="News/2026-12-21/125725-Trincomalee-Port's-revenue-is-3,280-million-in-11-months-Dep.md"><b>මාස 11 ක් තුළ ත්‍රිකුණාමලය වරායේ ආදායම මිලියන 3,280යි - නියෝජ්‍ය අමාත්‍ය අරුන් හේමචන්ද්‍ර</b></a> <code>18:00:00</code></li>
+    <li><a href="News/2026-12-21/125722-People-from-outside-the-villages-are-rallying-around-the-Poh.md"><b>නාමල් රාජපක්ෂ මීළඟ ජනාධිපතිවරයා බවට පත් කිරීමට ගම් පිටින් ජනතාව පොහොට්ටුවට වටා එක්වෙමින් සිටිනවා - සාගර</b></a> <code>17:45:00</code></li>
+    <li><a href="News/2026-12-21/125726-British-woman-trapped-in-Sri-Lanka-after-2022-struggle-gets-.md"><b>මෙරට සැඟව සිටි සිටි බ්‍රිතාන්‍ය කාන්තාවට වසර හතරකට පසු මව්රටට යාමට අවස්ථාව</b></a> <code>17:02:33</code></li>
+    <li><a href="News/2026-12-21/125721-TISL-moves-Supreme-Court-against-Public-Private-Partnership-.md"><b>රාජ්‍ය පෞද්ගලික හවුල් ව්‍යාපාර පනත් කෙටුම්පතට එරෙහිව TISL ශ්‍රේෂ්ඨාධිකරණයට</b></a> <code>16:30:00</code></li>
+    <li><a href="News/2026-12-21/125724-Sri-Lanka's-inflation-rises-to-9.8%-in-November.md"><b>මෙරට උද්ධමනය නොවැම්බර් මාසයේදී 9.8% දක්වා ඉහළට</b></a> <code>15:28:05</code></li>
   </ul>
 </details>
 
