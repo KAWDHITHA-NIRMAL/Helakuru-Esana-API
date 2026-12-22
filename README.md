@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-22/125738-The-Northern-Province-reports-the-highest-number-of-qualifie.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/exam-re.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-22/125742-SL-VS-IND-1ST-T20-India-set-a-target-of-169-runs.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/srilanka-vs-india-t20.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>මෙවර විශ්වවිද්‍යාල ප්‍රවේශයට වැඩිම සුදුසුකම්ලාභීන් පිරිස උතුරු පළාතෙන් වාර්තා වෙයි</h2>
-<p><i>The Northern Province reports the highest number of qualified candidates for university entrance this year</i></p>
+<h2>SL VS IND 1ST T20 : ඉන්දියාවට ලකුණු 169 ක ඉලක්කයක්</h2>
+<p><i>SL VS IND 1ST T20: India set a target of 169 runs</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-22&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=13%3A04%3A34&color=16a34a&style=flat-square" alt="Time" />
-  <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=183&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=20%3A49%3A43&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Category&message=Announcements&color=ea580c&style=flat-square" alt="Category" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=43&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-22/125738-The-Northern-Province-reports-the-highest-number-of-qualifie.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-22/125742-SL-VS-IND-1ST-T20-India-set-a-target-of-169-runs.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-22/125741-SL-VS-IND-1ST-T20-India-win-the-toss.md"><b>SL VS IND 1ST T20 : කාසියේ වාසිය ඉන්දියාවට</b></a> <code>18:42:26</code></li>
+    <li><a href="News/2026-12-22/125740-A-grenade-exploded-in-Kebitigollewa,-killing-the-father-of-t.md"><b>කැබිතිගොල්ලෑවේ අත්බෝම්බයක් පුපුරා එකම පවුලේ පියා මරුට, මව සහ දරුවන් දෙදෙනා තුවාල ලබා රෝහලට.</b></a> <code>17:54:35</code></li>
+    <li><a href="News/2026-12-22/125739-Cabinet-approval-to-gazette-the-bill-establishing-the-Nation.md"><b>ජාතික ප්‍රවාහන සුරක්ෂාව පිළිබඳ කොමිෂන් සභාව පිහිටුවීමේ පනත් කෙටුම්පත ගැසට් කිරීමට කැබිනට් අනුමැතිය</b></a> <code>17:13:26</code></li>
+    <li><a href="News/2026-12-22/125738-The-Northern-Province-reports-the-highest-number-of-qualifie.md"><b>මෙවර විශ්වවිද්‍යාල ප්‍රවේශයට වැඩිම සුදුසුකම්ලාභීන් පිරිස උතුරු පළාතෙන් වාර්තා වෙයි</b></a> <code>13:04:34</code></li>
     <li><a href="News/2026-12-22/125737-Fire-breaks-out-at-motorcycle-spare-parts-shop-in-Kesbewa.md"><b>කැස්බෑවේ යතුරුපැදි අමතර කොටස් වෙළෙඳසැලක ගින්නක්</b></a> <code>11:39:23</code></li>
-    <li><a href="News/2026-12-22/125732-Special-train-services-to-be-launched-for-Christmas-and-New-.md"><b>නත්තල් සහ වසර අවසාන නිවාඩුව වෙනුවෙන්  විශේෂ දුම්රිය ධාවනයට පියවර</b></a> <code>10:10:00</code></li>
-    <li><a href="News/2026-12-22/125735-A-new-mobile-app-called-Yathra-is-launched-for-railway-passe.md"><b>දුම්රිය මගීන් වෙනුවෙන් Yathra නමින් නව ජංගම දුරකථන යෙදුමක් හඳුන්වා දෙයි</b></a> <code>09:50:00</code></li>
-    <li><a href="News/2026-12-22/125736-Students-who-achieved-excellent-AL-results-announced.md"><b>උසස් පෙළ විශිෂ්ට ප්‍රතිඵල ලබාගත් සිසුන් ප්‍රකාශයට පත් කෙරේ</b></a> <code>09:37:24</code></li>
-    <li><a href="News/2026-12-22/125734-Sri-Lanka-experiences-the-shortest-day-and-longest-night-of-.md"><b>Winter solstice හේතුවෙන් වසරේ කෙටිම දහවල සහ දිගුම රාත්‍රිය අද ශ්‍රී ලංකාවට</b></a> <code>08:13:21</code></li>
   </ul>
 </details>
 
