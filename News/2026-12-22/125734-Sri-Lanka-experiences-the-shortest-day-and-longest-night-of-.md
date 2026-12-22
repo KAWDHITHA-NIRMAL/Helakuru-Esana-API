@@ -1,0 +1,72 @@
+# Winter solstice හේතුවෙන් වසරේ කෙටිම දහවල සහ දිගුම රාත්‍රිය අද ශ්‍රී ලංකාවට
+
+### Sri Lanka experiences the shortest day and longest night of the year due to the winter solstice today
+
+<p align="center">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/day-and-night.jpg" alt="News Image" width="600" style="border-radius: 8px;"/>
+</p>
+
+> 📅 **Published Date**: `2026-12-22`  
+> ⏰ **Published Time**: `08:13:21`  
+> 📂 **Category**: `Incidents / සිද්ධි`  
+> 💬 **Comments**: `86`  
+> 👍 **Reactions**: `❤️ 35 | 👍 31 | 😂 9 | 😮 13 | 😢 0 | 😡 1`  
+> 🔗 **Original Source**: [Helakuru Esana](https://www.helakuru.lk/esana/p/125734/)
+
+---
+
+### 📝 පුවත් විස්තරය (Sinhala):
+
+උතුරු අර්ධගෝලයේ ශීත සෘතු විෂුවය (Winter solstice) යෙදීම හේතුවෙන් අද (22) දිනයේ ශ්‍රී ලංකාව ඇතුළු උතුරු අර්ධගෝලයේ රටවලට 2026 වසරේ කෙටිම දහවල සහ දිගුම රාත්‍රිය උදාවීමට නියමිතව තිබෙනවා.
+
+ඒ අනුව කොළඹ නගරය ආශ්‍රිතව පැය 11 ක සහ මිනිත්තු 43 ක පමණ දහවල් කාලයක් මෙන්ම පැය 12 ක සහ මිනිත්තු 17 ක පමණ රාත්‍රී කාලයක් වාර්තා වීමට නියමිතයි.
+
+ශ්‍රී ලංකාව සමකයට ආසන්නව පිහිටීම නිසා මෙම දහවල් කාලයේ වෙනස සාපේක්ෂව කුඩා වුව ද, වඩාත් උතුරින් පිහිටි රටවලට සැලකිය යුතු ලෙස කෙටි දහවල් කාලයක් සහ දිගු රාත්‍රී කාලයක් අත්විඳීමට සිදු වන බවයි වැඩිදුරටත් සඳහන් වන්නේ.
+
+---
+
+### 🌐 English Summary:
+
+Due to the occurrence of the winter solstice in the Northern Hemisphere, Sri Lanka and other countries in the Northern Hemisphere are set to experience the shortest day and longest night of 2026 today (22).
+
+Accordingly, a daytime period of approximately 11 hours and 43 minutes and a night period of approximately 12 hours and 17 minutes are expected to be recorded in the Colombo area.
+
+It is further stated that although this difference in daytime is relatively small due to Sri Lanka's location close to the equator, countries further north experience significantly shorter daytime hours and longer nights.
+
+---
+
+<p align="center">
+  <a href="https://www.helakuru.lk/esana">
+    <img src="https://img.shields.io/badge/Helakuru%20Esana-Official%20Site-red?style=for-the-badge&logo=rss" alt="Helakuru Esana"/>
+  </a>
+  &nbsp;
+  <a href="https://t.me/HelakuruNewsLK">
+    <img src="https://img.shields.io/badge/Telegram-Helakuru%20News%20LK-blue?style=for-the-badge&logo=telegram" alt="Telegram Channel"/>
+  </a>
+</p>
+
+---
+
+<div align="center">
+
+### 👨‍💻 Developed & Maintained by
+**[Kawditha Nirmal](https://github.com/KAWDHITHA-NIRMAL)**  
+⚡ Powered by **[Code X SL </>](https://github.com/Code-X-SL)**
+
+<br>
+
+<p align="center">
+  <a href="https://whatsapp.com/channel/0029VatTpZU7oQhkw1WbZS0B" target="_blank">
+    <img src="https://social-card-codex.vercel.app/api?channellink=https://whatsapp.com/channel/0029VatTpZU7oQhkw1WbZS0B&theme=dark&overrideVerified=true&overrideVerifiedIcon=https://static.whatsapp.net/rsrc.php/v4/yM/r/SGDtYg_EYce.png&fontFamily=system-ui" width="280" alt="CodeX WhatsApp Channel" />
+  </a>
+  &nbsp;
+  <a href="https://t.me/codex_developer" target="_blank">
+    <img src="https://social-card-codex.vercel.app/api/telegram?username=codex_developer&theme=dark&overrideVerified=true&overrideVerifiedIcon=https://static.whatsapp.net/rsrc.php/v4/yM/r/SGDtYg_EYce.png&fontFamily=system-ui" width="280" alt="CodeX Telegram Channel" />
+  </a>
+  &nbsp;
+  <a href="https://whatsapp.com/channel/0029Va5ErMS2phHGA9yWn12X" target="_blank">
+    <img src="https://social-card-codex.vercel.app/api?channellink=https://whatsapp.com/channel/0029Va5ErMS2phHGA9yWn12X&theme=dark&overrideVerified=true&overrideVerifiedIcon=https://static.whatsapp.net/rsrc.php/v4/yM/r/SGDtYg_EYce.png&fontFamily=system-ui" width="280" alt="CodeX WhatsApp Community" />
+  </a>
+</p>
+
+</div>
