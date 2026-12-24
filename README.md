@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-23/125750-Three-wheeler-driver-injured-in-shooting-on-Saranankara-Road.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/crime-death.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-24/125753-Two-day-Christmas-ceasefire-begins-between-Russia-and-Ukrain.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/rusia-ukraine-odv.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>කළුබෝවිල සරණංකර පාරේ වෙඩි තැබීමකින් ත්‍රීරෝද රථ රියදුරෙකුට තුවාල</h2>
-<p><i>Three-wheeler driver injured in shooting on Saranankara Road, Kalubowila</i></p>
+<h2>රුසියාව සහ යුක්‍රේනය අතර දෙදින නත්තල් සටන් විරාමය ඇරඹෙයි</h2>
+<p><i>Two-day Christmas ceasefire begins between Russia and Ukraine</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-23&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=23%3A17%3A43&color=16a34a&style=flat-square" alt="Time" />
-  <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=17&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-24&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=08%3A05%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=6&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-23/125750-Three-wheeler-driver-injured-in-shooting-on-Saranankara-Road.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-24/125753-Two-day-Christmas-ceasefire-begins-between-Russia-and-Ukrain.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-24/125752-Gas-companies-issue-notice-regarding-gas-supply-during-festi.md"><b>උත්සව සමයේ ගෑස් සැපයුම ගැන ගෑස් සමාගම්වලින් දැනුම්දීමක්</b></a> <code>07:45:00</code></li>
+    <li><a href="News/2026-12-24/125751-Today's-weather-forecast.md"><b>අද කාලගුණ නිවේදනය</b></a> <code>07:11:15</code></li>
+    <li><a href="News/2026-12-23/125750-Three-wheeler-driver-injured-in-shooting-on-Saranankara-Road.md"><b>කළුබෝවිල සරණංකර පාරේ වෙඩි තැබීමකින් ත්‍රීරෝද රථ රියදුරෙකුට තුවාල</b></a> <code>23:17:43</code></li>
     <li><a href="News/2026-12-23/125749-15-mobile-phones-found-at-the-home-of-Lieutenant-Colonel-arr.md"><b>පාස්කු ප්‍රහාරයට අදාළව අත්අඩංගුවට ගත් ලුතිනන් කර්නල්ගේ නිවසින් ජංගම දුරකථන 15 ක් සොයාගනී</b></a> <code>15:49:17</code></li>
     <li><a href="News/2026-12-23/125748-Person-arrested-with-fake-rubber-stamps-and-numerous-documen.md"><b>ව්‍යාජ රබර් මුද්‍රා සහ ලේඛන රැසක් සමග පුද්ගලයෙක් අත්අඩංගුවට</b></a> <code>13:51:58</code></li>
-    <li><a href="News/2026-12-23/125747-Weather-advisory-issued-regarding-low-pressure-area.md"><b>අඩු පීඩන කලාපය ගැන කාලගුණයෙන් අවවාදාත්මක නිවේදනයක්</b></a> <code>11:45:25</code></li>
-    <li><a href="News/2026-12-23/125746-Decision-to-temporarily-disconnect-rooftop-solar-power-plant.md"><b>නත්තල් නිවාඩුවේ වහල මත ස්ථාපිත සූර්ය විදුලි බලාගාර තාවකාලිකව විසන්ධි කිරීමට තීරණයක්</b></a> <code>10:21:12</code></li>
-    <li><a href="News/2026-12-23/125745-Sri-Pada-pilgrimage-season-begins-today.md"><b>ශ්‍රී පාද වන්දනා සමය අදින් ආරම්භ වෙයි</b></a> <code>09:21:51</code></li>
   </ul>
 </details>
 
