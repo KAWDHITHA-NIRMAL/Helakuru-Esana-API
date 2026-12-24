@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-24/125760-Orders-to-call-for-a-report-on-the-drug-haul-seized-in-the-D.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/court-2[1].jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-24/125767-Sri-Lanka-set-a-target-of-192-runs.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/srilanka-vs-india-2nd-to-io.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>දෙවුන්දර මුහුදේදී අත්අඩංගුවට ගත් මත්ද්‍රව්‍ය තොගය ගැන වාර්තාවක් කැඳවන ලෙස නියෝග</h2>
-<p><i>Orders to call for a report on the drug haul seized in the Devundara sea</i></p>
+<h2>ශ්‍රී ලංකාවට ලකුණු 192 ක ඉලක්කයක්</h2>
+<p><i>Sri Lanka set a target of 192 runs</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-24&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=14%3A18%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=20%3A56%3A22&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=13&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=47&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-24/125760-Orders-to-call-for-a-report-on-the-drug-haul-seized-in-the-D.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-24/125767-Sri-Lanka-set-a-target-of-192-runs.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-24/125759-Three-wheeler-driver-injured-in-Kalubowila-shooting-dies.md"><b>කළුබෝවිල වෙඩි තැබීමෙන් තුවාල ලැබූ ත්‍රිරෝද රථ රියදුරා ජීවිතක්ෂයට</b></a> <code>11:32:17</code></li>
-    <li><a href="News/2026-12-24/125758-An-extraordinary-gazette-notification-amending-the-scopes-of.md"><b>අමාත්‍යාංශ කිහිපයක විෂය පථයන් සංශෝධනය කරමින්  අතිවිශේෂ ගැසට් නිවේදනයක්</b></a> <code>10:25:11</code></li>
-    <li><a href="News/2026-12-24/125757-A-special-circular-to-public-servants-regarding-the-commence.md"><b>2027 නව වසරේ රාජකාරී ආරම්භ කිරීම ගැන රාජ්‍ය සේවකයින්ට විශේෂ චක්‍රලේඛයක්</b></a> <code>09:05:00</code></li>
-    <li><a href="News/2026-12-24/125755-Anthropic's-internal-AI-agents-can-bypass-security-controls,.md"><b>Anthropic හි අභ්‍යන්තර AI agentsවරුන්ට ආරක්ෂක පාලනයන් මඟහැරිය හැකි බව අනාවරණය වෙයි</b></a> <code>08:50:00</code></li>
-    <li><a href="News/2026-12-24/125754-India-Sri-Lanka-second-T20-match-today.md"><b>ඉන්දියා - ශ්‍රී ලංකා දෙවන විස්සයි විස්ස තරගය අද</b></a> <code>08:20:00</code></li>
+    <li><a href="News/2026-12-24/125765-SL-VS-IND-2nd-T20-India-553-Over-6.md"><b>SL VS IND 2nd T20 : ඉන්දියාව 55/3 - Over 6</b></a> <code>19:39:08</code></li>
+    <li><a href="News/2026-12-24/125764-Christmas-dawns-on-the-islands-of-Kiribati.md"><b>කිරිබාති දූපත්වලට නත්තල උදාවෙයි</b></a> <code>19:02:17</code></li>
+    <li><a href="News/2026-12-24/125763-SL-VS-IND-2nd-T20-Sri-Lanka-win-the-toss.md"><b>SL VS IND 2nd T20 : කාසියේ වාසිය ශ්‍රී ලංකාවට</b></a> <code>18:36:45</code></li>
+    <li><a href="News/2026-12-24/125762-Liquor-stores-will-be-closed-tomorrow.md"><b>හෙට සුරාසැල් වැසෙයි</b></a> <code>18:15:55</code></li>
+    <li><a href="News/2026-12-24/125761-The-current-government-has-not-held-any-discussions-about-a-.md"><b>ඉන්දියාව සහ ලංකාව අතර පාලමක් ගැන වත්මන් රජය කිසිම සාකච්ඡාවක් කරලා නෑ, සාකච්ඡාව සිදු කර තිබෙන්නේ රනිල්ගේ කාලේ - නලින්ද ජයතිස්ස</b></a> <code>15:45:37</code></li>
   </ul>
 </details>
 
