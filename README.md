@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-25/125774-Unauthorized-fence-removed-in-Arisimale-area.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/asirimale-case.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-25/125776-Sri-Lanka-Podujana-Peramuna-requests-Bangladesh-to-ensure-Sh.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/sheik-hasina-if0v.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අරිසිමලේ ප්‍රදේශයේ අනවසර වැට ඉවත් කරයි</h2>
-<p><i>Unauthorized fence removed in Arisimale area</i></p>
+<h2>ෂෙයික් හසීනාගේ ආරක්ෂාව තහවුරු කරන ලෙස ශ්‍රී ලංකා පොදුජන පෙරමුණ බංග්ලාදේශයෙන් ඉල්ලයි</h2>
+<p><i>Sri Lanka Podujana Peramuna requests Bangladesh to ensure Sheikh Hasina's security</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-25&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=11%3A10%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=17%3A15%3A00&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=138&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=170&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-25/125774-Unauthorized-fence-removed-in-Arisimale-area.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-25/125776-Sri-Lanka-Podujana-Peramuna-requests-Bangladesh-to-ensure-Sh.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-25/125775-Weather-warning-issued-for-heavy-rains-in-the-East,-Nuwara-E.md"><b>නැගෙනහිර, නුවරඑළිය, මාතලේ සහ පොළොන්නරුවට තද වැසි ගැන කාලගුණයෙන් අනතුරු ඇඟවීමක්</b></a> <code>16:43:05</code></li>
+    <li><a href="News/2026-12-25/125774-Unauthorized-fence-removed-in-Arisimale-area.md"><b>අරිසිමලේ ප්‍රදේශයේ අනවසර වැට ඉවත් කරයි</b></a> <code>11:10:00</code></li>
     <li><a href="News/2026-12-25/125773-NASA-releases-photo-of-Christmas-tree-shaped-star-cluster.md"><b>නත්තල් ගසක හැඩැති තාරකා පන්තියක ඡායාරූපයක් නාසා ආයතනයෙන් ප්‍රකාශයට පත් කරයි</b></a> <code>10:34:05</code></li>
     <li><a href="News/2026-12-25/125771-Christmas-greetings-from-the-President,-Prime-Minister-and-O.md"><b>නත්තල වෙනුවෙන් ජනපති, අගමැති හා විපක්ෂ නායකගෙන් සුබ පැතුම්</b></a> <code>07:40:00</code></li>
     <li><a href="News/2026-12-25/125770-It's-a-wonderful-Christmas-today..md"><b>අසිරිමත් නත්තල අදයි</b></a> <code>07:00:00</code></li>
-    <li><a href="News/2026-12-25/125769-Today's-weather-forecast.md"><b>අද කාලගුණ නිවේදනය</b></a> <code>06:37:19</code></li>
-    <li><a href="News/2026-12-24/125768-India-won-by-30-runs.md"><b>ඉන්දියාවට ලකුණු 30 ක ජයක්</b></a> <code>22:52:02</code></li>
   </ul>
 </details>
 
