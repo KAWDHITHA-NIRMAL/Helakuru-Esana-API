@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-24/125768-India-won-by-30-runs.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/srilanka-vs-india-2nd-to-io.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-25/125770-It's-a-wonderful-Christmas-today..md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/Merry-Christmas!.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ඉන්දියාවට ලකුණු 30 ක ජයක්</h2>
-<p><i>India won by 30 runs</i></p>
+<h2>අසිරිමත් නත්තල අදයි</h2>
+<p><i>It's a wonderful Christmas today.</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-24&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=22%3A52%3A02&color=16a34a&style=flat-square" alt="Time" />
-  <img src="https://img.shields.io/static/v1?label=Category&message=Announcements&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=61&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-25&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=07%3A00%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=13&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-24/125768-India-won-by-30-runs.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-25/125770-It's-a-wonderful-Christmas-today..md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-25/125769-Today's-weather-forecast.md"><b>අද කාලගුණ නිවේදනය</b></a> <code>06:37:19</code></li>
+    <li><a href="News/2026-12-24/125768-India-won-by-30-runs.md"><b>ඉන්දියාවට ලකුණු 30 ක ජයක්</b></a> <code>22:52:02</code></li>
     <li><a href="News/2026-12-24/125767-Sri-Lanka-set-a-target-of-192-runs.md"><b>ශ්‍රී ලංකාවට ලකුණු 192 ක ඉලක්කයක්</b></a> <code>20:56:22</code></li>
     <li><a href="News/2026-12-24/125765-SL-VS-IND-2nd-T20-India-553-Over-6.md"><b>SL VS IND 2nd T20 : ඉන්දියාව 55/3 - Over 6</b></a> <code>19:39:08</code></li>
     <li><a href="News/2026-12-24/125764-Christmas-dawns-on-the-islands-of-Kiribati.md"><b>කිරිබාති දූපත්වලට නත්තල උදාවෙයි</b></a> <code>19:02:17</code></li>
-    <li><a href="News/2026-12-24/125763-SL-VS-IND-2nd-T20-Sri-Lanka-win-the-toss.md"><b>SL VS IND 2nd T20 : කාසියේ වාසිය ශ්‍රී ලංකාවට</b></a> <code>18:36:45</code></li>
-    <li><a href="News/2026-12-24/125762-Liquor-stores-will-be-closed-tomorrow.md"><b>හෙට සුරාසැල් වැසෙයි</b></a> <code>18:15:55</code></li>
   </ul>
 </details>
 
