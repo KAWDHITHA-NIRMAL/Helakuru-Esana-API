@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-26/125784-Spill-Gates-of-Upper-Kotmale-and-Moragahakanda-Reservoirs-Op.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/kothmale-dam-ff.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-27/125785-Today's-weather-forecast.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/weather-thumb-new-1[1].jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ඉහළ කොත්මලේ සහ මොරගහකන්ද ජලාශවල වාන් දොරටු විවෘත කෙරෙයි</h2>
-<p><i>Spill Gates of Upper Kotmale and Moragahakanda Reservoirs Opened</i></p>
+<h2>අද කාලගුණ නිවේදනය</h2>
+<p><i>Today's weather forecast</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-26&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=12%3A40%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-27&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=07%3A27%3A54&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=55&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=0&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-26/125784-Spill-Gates-of-Upper-Kotmale-and-Moragahakanda-Reservoirs-Op.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-27/125785-Today's-weather-forecast.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-26/125784-Spill-Gates-of-Upper-Kotmale-and-Moragahakanda-Reservoirs-Op.md"><b>ඉහළ කොත්මලේ සහ මොරගහකන්ද ජලාශවල වාන් දොරටු විවෘත කෙරෙයි</b></a> <code>12:40:00</code></li>
     <li><a href="News/2026-12-26/125783-Kausalya-Narendran-Postpones-Appearance-Before-Parliamentary.md"><b>කෞෂල්‍යා නරේන්ද්‍රන් පාර්ලිමේන්තු ආචාර ධර්ම කමිටුව හමුවේ පෙනී සිටීම දෙවන වරටත් කල් දමයි</b></a> <code>11:45:00</code></li>
     <li><a href="News/2026-12-26/125782-Steps-to-Destroy-Piled-Up-Vehicle-Number-Plates-if-Not-Colle.md"><b>ගොඩ ගැසී ඇති වාහන අංක තහඩු ජනවාරි 31 වැනිදාට පෙර රැගෙන නොගියහොත් විනාශ කිරීමට පියවර</b></a> <code>10:30:00</code></li>
     <li><a href="News/2026-12-26/125781-Tourist-Arrivals-in-2026-Surpass-2.3-Million.md"><b>2026 වසරේ සංචාරක පැමිණීම් ලක්ෂ 23 ඉක්මවයි</b></a> <code>09:50:00</code></li>
     <li><a href="News/2026-12-26/125780-5.5-magnitude-earthquake-hits-Indonesia.md"><b>ඉන්දුනීසියාවේ රික්ටර් මාපක 5.5 ක ප්‍රබලත්වයෙන් යුත් භූ කම්පනයක්</b></a> <code>09:11:53</code></li>
-    <li><a href="News/2026-12-26/125779-Special-Transport-Services-Implemented-for-People-Returning-.md"><b>නත්තල් නිවාඩුවෙන් පසු නැවත පැමිණෙන ජනතාව උදෙසා විශේෂ ප්‍රවාහන සේවාවන් ක්‍රියාත්මක කෙරේ</b></a> <code>08:20:00</code></li>
   </ul>
 </details>
 
