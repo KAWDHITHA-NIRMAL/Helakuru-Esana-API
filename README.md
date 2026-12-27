@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-27/125794-Sri-Lanka-set-a-target-of-260-runs.md">
+<a href="News/2026-12-27/125796-India-wins-T20-series.md">
   <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/srilanka-vs-india-3rd-to-oi.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ශ්‍රී ලංකාවට ලකුණු 260 ක ඉලක්කයක්</h2>
-<p><i>Sri Lanka set a target of 260 runs</i></p>
+<h2>T20 තරගාවලියේ ජය ඉන්දියාවට</h2>
+<p><i>India wins T20 series</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-27&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=20%3A43%3A06&color=16a34a&style=flat-square" alt="Time" />
-  <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=80&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=22%3A37%3A58&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Category&message=Announcements&color=ea580c&style=flat-square" alt="Category" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=112&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-27/125794-Sri-Lanka-set-a-target-of-260-runs.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-27/125796-India-wins-T20-series.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-27/125795-Shooting-on-Malwatte-Road,-Dehiwala.md"><b>දෙහිවල මල්වත්ත පාරේ වෙඩි තැබීමක්</b></a> <code>22:00:35</code></li>
+    <li><a href="News/2026-12-27/125794-Sri-Lanka-set-a-target-of-260-runs.md"><b>ශ්‍රී ලංකාවට ලකුණු 260 ක ඉලක්කයක්</b></a> <code>20:43:06</code></li>
     <li><a href="News/2026-12-27/125793-India-wins-the-toss.md"><b>කාසියේ වාසිය ඉන්දියාවට</b></a> <code>18:45:01</code></li>
     <li><a href="News/2026-12-27/125792-New-guidelines-from-the-Central-Bank-regarding-12-banking-se.md"><b>ගාස්තු අය කළ නොහැකි බැංකු සේවා 12 ක් සම්බන්ධයෙන් මහ බැංකුවෙන් නව මාර්ගෝපදේශ</b></a> <code>14:21:02</code></li>
     <li><a href="News/2026-12-27/125791-318-drunk-drivers-arrested-in-special-operation-conducted-is.md"><b>දිවයින පුරා සිදුකළ විශේෂ මෙහෙයුමෙන් බීමත් රියදුරන් 318 ක් අත්අඩංගුවට</b></a> <code>12:17:46</code></li>
-    <li><a href="News/2026-12-27/125790-Elon-Musk-says-AI-will-surpass-humans-by-2027.md"><b>2027 වන විට AI, මිනිසා අභිබවා යන බවට Elon Muskගෙන් ප්‍රකාශයක්</b></a> <code>10:07:08</code></li>
-    <li><a href="News/2026-12-27/125788-India-Sri-Lanka-third-T20-match-today.md"><b>ඉන්දියා - ශ්‍රී ලංකා තෙවන විස්සයි විස්ස තරගය අද</b></a> <code>09:00:00</code></li>
   </ul>
 </details>
 
