@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-27/125796-India-wins-T20-series.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/srilanka-vs-india-3rd-to-oi.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-28/125801-Suspect-Who-Aided-and-Abetted-Galle-Railway-Station-Shooting.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/court-2[1].jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>T20 තරගාවලියේ ජය ඉන්දියාවට</h2>
-<p><i>India wins T20 series</i></p>
+<h2>ගාල්ල දුම්රිය ස්ථානයේ වෙඩි තැබීමේ සිද්ධියට ආධාර අනුබල දුන් සැකකරු රක්ෂිත බන්ධනාගාරගත කෙරේ</h2>
+<p><i>Suspect Who Aided and Abetted Galle Railway Station Shooting Remanded</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-27&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=22%3A37%3A58&color=16a34a&style=flat-square" alt="Time" />
-  <img src="https://img.shields.io/static/v1?label=Category&message=Announcements&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=113&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-28&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=08%3A40%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=10&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-27/125796-India-wins-T20-series.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-28/125801-Suspect-Who-Aided-and-Abetted-Galle-Railway-Station-Shooting.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-27/125795-Shooting-on-Malwatte-Road,-Dehiwala.md"><b>දෙහිවල මල්වත්ත පාරේ වෙඩි තැබීමක්</b></a> <code>22:00:35</code></li>
-    <li><a href="News/2026-12-27/125794-Sri-Lanka-set-a-target-of-260-runs.md"><b>ශ්‍රී ලංකාවට ලකුණු 260 ක ඉලක්කයක්</b></a> <code>20:43:06</code></li>
-    <li><a href="News/2026-12-27/125793-India-wins-the-toss.md"><b>කාසියේ වාසිය ඉන්දියාවට</b></a> <code>18:45:01</code></li>
-    <li><a href="News/2026-12-27/125792-New-guidelines-from-the-Central-Bank-regarding-12-banking-se.md"><b>ගාස්තු අය කළ නොහැකි බැංකු සේවා 12 ක් සම්බන්ධයෙන් මහ බැංකුවෙන් නව මාර්ගෝපදේශ</b></a> <code>14:21:02</code></li>
-    <li><a href="News/2026-12-27/125791-318-drunk-drivers-arrested-in-special-operation-conducted-is.md"><b>දිවයින පුරා සිදුකළ විශේෂ මෙහෙයුමෙන් බීමත් රියදුරන් 318 ක් අත්අඩංගුවට</b></a> <code>12:17:46</code></li>
+    <li><a href="News/2026-12-28/125800-Committee-Appointed-to-Study-Next-Steps-Following-the-Intern.md"><b>ජාත්‍යන්තර මූල්‍ය අරමුදලේ වැඩසටහනින් පසුව, ඉදිරි පියවර ගැන අධ්‍යයනය කිරීමට කමිටුවක්</b></a> <code>08:00:00</code></li>
+    <li><a href="News/2026-12-28/125799-New-Guidelines-Issued-by-the-Central-Bank-to-Regulate-Fees-a.md"><b>බැංකු සහ මූල්‍ය ආයතනවල ගාස්තු සහ දඩ මුදල් පාලනයට මහ බැංකුවෙන් නව මාර්ගෝපදේශ නිකුත් කෙරේ</b></a> <code>07:30:00</code></li>
+    <li><a href="News/2026-12-28/125798-Consumer-Affairs-Authority-Recovers-Over-Rs.-17-Million-in-F.md"><b>උත්සව සමයේ වැටලීම්වලින් පාරිභෝගික කටයුතු පිළිබඳ අධිකාරිය රුපියල් මිලියන 17 කට අධික දඩ අය කරගනියි</b></a> <code>07:05:00</code></li>
+    <li><a href="News/2026-12-28/125797-Today's-weather-forecast.md"><b>අද කාලගුණ නිවේදනය</b></a> <code>06:15:00</code></li>
+    <li><a href="News/2026-12-27/125796-India-wins-T20-series.md"><b>T20 තරගාවලියේ ජය ඉන්දියාවට</b></a> <code>22:37:58</code></li>
   </ul>
 </details>
 
