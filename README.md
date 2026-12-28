@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-28/125801-Suspect-Who-Aided-and-Abetted-Galle-Railway-Station-Shooting.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/court-2[1].jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-28/125819-How-Can-the-People-Tighten-Their-Belts-Any-More-Harsha-de-Si.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/harsha-de-silva-budget-2025.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ගාල්ල දුම්රිය ස්ථානයේ වෙඩි තැබීමේ සිද්ධියට ආධාර අනුබල දුන් සැකකරු රක්ෂිත බන්ධනාගාරගත කෙරේ</h2>
-<p><i>Suspect Who Aided and Abetted Galle Railway Station Shooting Remanded</i></p>
+<h2>ජනතාව මීට වඩා කොහොමද පටි තද කරගන්නේ? - හර්ෂ ද සිල්වා</h2>
+<p><i>How Can the People Tighten Their Belts Any More? - Harsha de Silva</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-28&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=08%3A40%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=18%3A10%3A00&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=10&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=19&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-28/125801-Suspect-Who-Aided-and-Abetted-Galle-Railway-Station-Shooting.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-28/125819-How-Can-the-People-Tighten-Their-Belts-Any-More-Harsha-de-Si.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-28/125800-Committee-Appointed-to-Study-Next-Steps-Following-the-Intern.md"><b>ජාත්‍යන්තර මූල්‍ය අරමුදලේ වැඩසටහනින් පසුව, ඉදිරි පියවර ගැන අධ්‍යයනය කිරීමට කමිටුවක්</b></a> <code>08:00:00</code></li>
-    <li><a href="News/2026-12-28/125799-New-Guidelines-Issued-by-the-Central-Bank-to-Regulate-Fees-a.md"><b>බැංකු සහ මූල්‍ය ආයතනවල ගාස්තු සහ දඩ මුදල් පාලනයට මහ බැංකුවෙන් නව මාර්ගෝපදේශ නිකුත් කෙරේ</b></a> <code>07:30:00</code></li>
-    <li><a href="News/2026-12-28/125798-Consumer-Affairs-Authority-Recovers-Over-Rs.-17-Million-in-F.md"><b>උත්සව සමයේ වැටලීම්වලින් පාරිභෝගික කටයුතු පිළිබඳ අධිකාරිය රුපියල් මිලියන 17 කට අධික දඩ අය කරගනියි</b></a> <code>07:05:00</code></li>
-    <li><a href="News/2026-12-28/125797-Today's-weather-forecast.md"><b>අද කාලගුණ නිවේදනය</b></a> <code>06:15:00</code></li>
-    <li><a href="News/2026-12-27/125796-India-wins-T20-series.md"><b>T20 තරගාවලියේ ජය ඉන්දියාවට</b></a> <code>22:37:58</code></li>
+    <li><a href="News/2026-12-28/125818-Complaint-to-CID-Regarding-Alleged-Incident-of-Ministry-of-H.md"><b>සෞඛ්‍ය අමාත්‍යාංශයේ දත්ත හැකර්කරුවන් අතට පත්වූ බව කියන සිද්ධිය ගැන CIDයට පැමිණිල්ලක්</b></a> <code>17:15:00</code></li>
+    <li><a href="News/2026-12-28/125815-Total-Export-Earnings-Reach-the-USD-17-Billion-Mark-in-the-F.md"><b>2026 පළමු මාස 11 තුළ සමස්ත අපනයන ආදායම ඇමෙරිකානු ඩොලර් බිලියන 17 සීමාවට ලඟාවෙයි</b></a> <code>16:45:00</code></li>
+    <li><a href="News/2026-12-28/125820-Heavy-traffic-jam-on-the-expressway-between-Galanigama-and-D.md"><b>ගැලනිගම සහ දොඩම්ගොඩ අතර අධිවේගී මාර්ගයේ ලොරියක් පෙරළීමෙන් දැඩි රථවාහන තදබදයක්</b></a> <code>16:25:13</code></li>
+    <li><a href="News/2026-12-28/125817-69-new-dental-surgery-graduates-given-appointments.md"><b>නවක දන්ත ශල්‍ය වෛද්‍ය උපාධිධාරීන් 69 දෙනෙකුට පත්වීම් ලබාදෙයි</b></a> <code>16:00:27</code></li>
+    <li><a href="News/2026-12-28/125816-Advisory-Notice-on-Severe-Lightning-for-12-Districts.md"><b>දිස්ත්‍රික්ක 12 කට ප්‍රබල අකුණු පිළිබඳ අවවාදාත්මක නිවේදනයක්</b></a> <code>15:10:00</code></li>
   </ul>
 </details>
 
