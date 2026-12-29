@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-29/125826-Clarification-from-Police-Regarding-the-Unruly-Situation-Tha.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/welikada-police-case.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-29/125845-Announcement-from-the-Central-Bank-Regarding-28-Institutions.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/central-bank[1].jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>වැලිකඩ පොලිසිය තුළ ඇතිවූ කලහකාරී තත්ත්වය ගැන පොලිසියෙන් කරුණු පැහැදිලි කිරීමක්</h2>
-<p><i>Clarification from Police Regarding the Unruly Situation That Arose Inside the Welikada Police Station</i></p>
+<h2>තහනම් පිරමීඩ යෝජනා ක්‍රම පවත්වාගෙන ගිය ආයතන 28 ක් ගැන මහ බැංකුවෙන් නිවේදනයක්</h2>
+<p><i>Announcement from the Central Bank Regarding 28 Institutions That Operated Prohibited Pyramid Schemes</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-29&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=10%3A10%3A52&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=17%3A30%3A00&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=4&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=2&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-29/125826-Clarification-from-Police-Regarding-the-Unruly-Situation-Tha.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-29/125845-Announcement-from-the-Central-Bank-Regarding-28-Institutions.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-29/125825-Namal-Rajapaksa-Brought-to-Colombo-Magistrate's-Court-for-th.md"><b>ක්‍රිෂ් නඩුව සඳහා නාමල් රාජපක්ෂ කොළඹ මහේස්ත්‍රාත් අධිකරණය වෙත රැගෙන එයි</b></a> <code>09:49:03</code></li>
-    <li><a href="News/2026-12-29/125824-Individual-Arrested-for-Defrauding-Over-Rs.-10-Million-via-T.md"><b>ටෙලිග්‍රෑම් හරහා රුපියල් කෝටියකට අධික මුදල් වංචා කළ පුද්ගලයෙකු අත්අඩංගුවට</b></a> <code>08:00:00</code></li>
-    <li><a href="News/2026-12-29/125822-United-Nations-Security-Council-to-Hold-Emergency-Meeting-to.md"><b>කියුබානු ප්‍රහාරය ගැන සාකච්ඡා කිරීමට එක්සත් ජාතීන්ගේ ආරක්ෂක මණ්ඩලය හදිසියේ රැස්වෙයි</b></a> <code>07:20:00</code></li>
-    <li><a href="News/2026-12-29/125823-Token-Strike-Launched-by-SriLankan-Airlines-Cabin-Crew-Tempo.md"><b>ශ්‍රීලන්කන් ගුවන් සේවකයින් ආරම්භ කළ සංකේත වැඩ වර්ජනය තාවකාලිකව අත්හිටුවයි</b></a> <code>07:00:00</code></li>
-    <li><a href="News/2026-12-29/125821-Today's-weather-forecast.md"><b>අද කාලගුණ නිවේදනය</b></a> <code>06:30:00</code></li>
+    <li><a href="News/2026-12-29/125844-No-Ability-to-Fulfill-Unfair-Demands-of-Airline-Staff-Deputy.md"><b>ගුවන් සේවා කාර්ය මණ්ඩලයේ අසාධාරණ ඉල්ලීම් ඉටු කිරීමේ හැකියාවක් නෑ - නියෝජ්‍ය අමාත්‍ය ජනිත රුවන්</b></a> <code>16:45:00</code></li>
+    <li><a href="News/2026-12-29/125843-Steps-to-Introduce-the-Metro-Bus-Service-to-the-Galle.md"><b>මෙට්‍රෝ බස් සේවාව ගාල්ල දිස්ත්‍රික්කයටත් හඳුන්වා දීමට පියවර</b></a> <code>15:55:00</code></li>
+    <li><a href="News/2026-12-29/125842-Bribery-Commission-Informs-That-It-Expects-to-File-a-Case-Ag.md"><b>මනුෂ නානායක්කාරට එරෙහිව දූෂණ චෝදනා යටතේ නඩු පැවරීමට අපේක්ෂා කරන බව අල්ලස් කොමිසම දැනුම් දෙයි</b></a> <code>15:35:00</code></li>
+    <li><a href="News/2026-12-29/125841-Advisory-Notice-Regarding-Thundershowers.md"><b>ගිගුරුම් සහිත වැසි පිළිබඳ අවවාදාත්මක නිවේදනයක්</b></a> <code>15:06:55</code></li>
+    <li><a href="News/2026-12-29/125840-Sri-Lanka-Passport-Drops-13-Places-in-Global-Rankings-Accord.md"><b>Passport Reports දර්ශකයට අනුව ශ්‍රී ලංකා විදේශ ගමන් බලපත්‍රය ලෝක ශ්‍රේණිගත කිරීම්වල ස්ථාන 13 කින් පහළට</b></a> <code>14:40:00</code></li>
   </ul>
 </details>
 
