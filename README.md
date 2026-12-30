@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-29/125846-Pawan-Rathnayake-Scores-a-Brilliant-Double-Century-in-the-Ma.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/pavan-test.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-30/125862-Code-of-Two-Google-Gemini-AI-Models-Stolen-in-a-Cyberattack.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/gemini-ai-hack.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>පවන් රත්නායකගෙන් Major League පිටියේදී විශිෂ්ට ද්විත්ව ශතකයක්</h2>
-<p><i>Pawan Rathnayake Scores a Brilliant Double Century in the Major League Arena</i></p>
+<h2>ගූගල් සමාගමේ Gemini AI මාදිලි දෙකක කේත සයිබර් ප්‍රහාරයකින් සොරාගෙන ඇති බවට අනාවරණය වෙයි</h2>
+<p><i>Code of Two Google Gemini AI Models Stolen in a Cyberattack</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-29&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=18%3A40%3A00&color=16a34a&style=flat-square" alt="Time" />
-  <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=73&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-30&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=13%3A20%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Category&message=Voice&color=ea580c&style=flat-square" alt="Category" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=50&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-29/125846-Pawan-Rathnayake-Scores-a-Brilliant-Double-Century-in-the-Ma.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-30/125862-Code-of-Two-Google-Gemini-AI-Models-Stolen-in-a-Cyberattack.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-29/125845-Announcement-from-the-Central-Bank-Regarding-28-Institutions.md"><b>තහනම් පිරමීඩ යෝජනා ක්‍රම පවත්වාගෙන ගිය ආයතන 28 ක් ගැන මහ බැංකුවෙන් නිවේදනයක්</b></a> <code>17:30:00</code></li>
-    <li><a href="News/2026-12-29/125844-No-Ability-to-Fulfill-Unfair-Demands-of-Airline-Staff-Deputy.md"><b>ගුවන් සේවා කාර්ය මණ්ඩලයේ අසාධාරණ ඉල්ලීම් ඉටු කිරීමේ හැකියාවක් නෑ - නියෝජ්‍ය අමාත්‍ය ජනිත රුවන්</b></a> <code>16:45:00</code></li>
-    <li><a href="News/2026-12-29/125843-Steps-to-Introduce-the-Metro-Bus-Service-to-the-Galle.md"><b>මෙට්‍රෝ බස් සේවාව ගාල්ල දිස්ත්‍රික්කයටත් හඳුන්වා දීමට පියවර</b></a> <code>15:55:00</code></li>
-    <li><a href="News/2026-12-29/125842-Bribery-Commission-Informs-That-It-Expects-to-File-a-Case-Ag.md"><b>මනුෂ නානායක්කාරට එරෙහිව දූෂණ චෝදනා යටතේ නඩු පැවරීමට අපේක්ෂා කරන බව අල්ලස් කොමිසම දැනුම් දෙයි</b></a> <code>15:35:00</code></li>
-    <li><a href="News/2026-12-29/125841-Advisory-Notice-Regarding-Thundershowers.md"><b>ගිගුරුම් සහිත වැසි පිළිබඳ අවවාදාත්මක නිවේදනයක්</b></a> <code>15:06:55</code></li>
+    <li><a href="News/2026-12-30/125857-Books-Launched-Under-the-'Sihinayata-Piyapath'-Program-That-.md"><b>නවක ලේඛක ලේඛිකාවන්ගේ කුළුඳුල් සාහිත්‍ය නිර්මාණ මුද්‍රණය කරන සිහිනයට පියාපත් වැඩසටහන යටතේ කෘති ජනගත කරයි</b></a> <code>12:50:00</code></li>
+    <li><a href="News/2026-12-30/125854-Steps-to-Implement-the-'Janapathi-Janadora'-Public-Relations.md"><b>ජනපති ජනදොර මහජන සම්බන්ධතා ඩිජිටල්කරණ වැඩසටහන ජනවාරි 01 වැනිදා සිට ක්‍රියාත්මක කිරීමට පියවර</b></a> <code>12:25:00</code></li>
+    <li><a href="News/2026-12-30/125861-Kaduwela-Mayor-Ranjan-Jayalal-resigns-from-his-position.md"><b>කඩුවෙල නගරාධිපති රංජන් ජයලාල් සිය ධුරයෙන් ඉල්ලා අස්වෙයි</b></a> <code>11:57:26</code></li>
+    <li><a href="News/2026-12-30/125860-Journalist-Tharindu-Jayawardena,-Who-Revealed-Information-Ab.md"><b>පාස්කු ප්‍රහාරය ගැන තොරතුරු හෙළි කළ මාධ්‍යවේදී තරිඳු ජයවර්ධන පොලිස් ආරක්ෂාව ඉල්ලයි</b></a> <code>11:50:00</code></li>
+    <li><a href="News/2026-12-30/125855-Complaint-Over-Removal-of-Venerable-Gnanasara-Thero's-Robe-T.md"><b>ඥානසාර හිමියන්ගේ චීවරය ඉවත් කිරීමේ සිද්ධිය ගැන පැමිණිල්ල මානව හිමිකම් කොමිසම හමුවේ විභාගයට ගැනෙයි</b></a> <code>11:35:00</code></li>
   </ul>
 </details>
 
