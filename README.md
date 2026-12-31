@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-30/125868-Steps-to-Certify-Passenger-Transport-via-Drones-and-Beira-La.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/baira-bere-drone.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-31/125874-Special-Security-and-Traffic-Plan-for-Colombo-Today.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/traffic[1].jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ඩ්‍රෝන යානා මගින් මගී ප්‍රවාහනයට කිරීමටත්, බේරේ වැව ජලතර ගුවන් තොටුපොළක් ලෙසත් සහතික කිරීමට පියවර</h2>
-<p><i>Steps to Certify Passenger Transport via Drones and Beira Lake as a Water Aerodrome</i></p>
+<h2>කොළඹට අද විශේෂ ආරක්ෂක සහ රථවාහන සැලැස්මක්</h2>
+<p><i>Special Security and Traffic Plan for Colombo Today</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-30&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=19%3A00%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-31&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=08%3A10%3A00&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=132&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=6&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-30/125868-Steps-to-Certify-Passenger-Transport-via-Drones-and-Beira-La.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-31/125874-Special-Security-and-Traffic-Plan-for-Colombo-Today.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-31/125872-No-Water-Tariff-Revision-in-the-First-06-Months-of-2027-Nati.md"><b>2027 මුල් මාස 06 තුළ ජල ගාස්තු සංශෝධනයක් නැහැ - ජාතික ජලසම්පාදන හා ජලාපවහන මණ්ඩලය</b></a> <code>07:40:00</code></li>
+    <li><a href="News/2026-12-31/125871-Cuba-will-not-kneel-before-the-empire-President-Díaz-Canel.md"><b>අමෙරිකානු අධිරාජ්‍යවාදය හමුවේ දණ නමන්නේ නැහැ - කියුබානු ජනපති</b></a> <code>07:05:00</code></li>
+    <li><a href="News/2026-12-31/125870-Today's-weather-forecast.md"><b>අද කාලගුණ නිවේදනය</b></a> <code>06:32:42</code></li>
+    <li><a href="News/2026-12-30/125868-Steps-to-Certify-Passenger-Transport-via-Drones-and-Beira-La.md"><b>ඩ්‍රෝන යානා මගින් මගී ප්‍රවාහනයට කිරීමටත්, බේරේ වැව ජලතර ගුවන් තොටුපොළක් ලෙසත් සහතික කිරීමට පියවර</b></a> <code>19:00:00</code></li>
     <li><a href="News/2026-12-30/125865-New-Vehicle-Registrations-Exceed-500,000-in-11-Months.md"><b>මාස 11 ක් තුළ අලුත් වාහන ලියාපදිංචිය ලක්ෂ 05 ඉක්මවයි</b></a> <code>18:30:00</code></li>
-    <li><a href="News/2026-12-30/125863-Over-15,000-Development-Projects-Implemented-Island-Wide-Und.md"><b>ප්‍රජා ශක්ති වැඩසටහන යටතේ දිවයින පුරා සංවර්ධන ව්‍යාපෘති 15,000 කට වැඩි සංඛ්‍යාවක් ක්‍රියාත්මක කෙරේ</b></a> <code>17:55:00</code></li>
-    <li><a href="News/2026-12-30/125869-Air-Vice-Marshal-L.H.-Sumanaweera-Appointed-as-New-Commander.md"><b>නව ගුවන් හමුදාපති ලෙස එයාර් වයිස් මාර්ෂල් එල්.එච්. සුමනවීර පත් කෙරේ</b></a> <code>17:27:44</code></li>
-    <li><a href="News/2026-12-30/125867-Proposal-to-Provide-Hambantota-Laugfs-Gas-Terminal-Facilitie.md"><b>හම්බන්තොට ලාෆ්ස් ගෑස් පර්යන්තයේ පහසුකම් ලිට්‍රෝ සමාගමට ලබාදීමට යෝජනාවක්</b></a> <code>15:25:00</code></li>
-    <li><a href="News/2026-12-30/125866-Steps-to-Increase-Parking-Fees-Within-the-Colombo-Municipal-.md"><b>කොළඹ නාගරික සීමාවේ රථවාහන නැවැත්වීමේ ගාස්තු ඉහළ දැමීමට පියවර</b></a> <code>15:10:00</code></li>
   </ul>
 </details>
 
