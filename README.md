@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2027-01-01/125902-Sri-Lanka-Warmly-Welcomes-the-2027-New-Year.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/2027-new-year-srilanka.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2027-01-01/125914-Over-81-Billion-Rupees-Worth-of-Narcotics-Seized-by-Navy-in-.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/navy-sl-drug.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>2027 නව වසර ශ්‍රී ලංකාව උණුසුම් ලෙසින් පිළිගනියි</h2>
-<p><i>Sri Lanka Warmly Welcomes the 2027 New Year</i></p>
+<h2>2026 වසරේදී රුපියල් බිලියන 81 කට අධික මත්ද්‍රව්‍ය නාවික හමුදා භාරයට</h2>
+<p><i>Over 81 Billion Rupees Worth of Narcotics Seized by Navy in 2026</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2027-01-01&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=08%3A30%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=17%3A50%3A00&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=37&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=9&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2027-01-01/125902-Sri-Lanka-Warmly-Welcomes-the-2027-New-Year.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2027-01-01/125914-Over-81-Billion-Rupees-Worth-of-Narcotics-Seized-by-Navy-in-.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2027-01-01/125901-May-it-be-a-year-that-brings-new-expectations-and-the-streng.md"><b>නව අපේක්ෂාවන් සහ අභියෝග ජය ගැනීමේ ශක්තිය උදා කර දෙන වසරක් වේවා - විපක්ෂ නායක</b></a> <code>08:00:00</code></li>
-    <li><a href="News/2027-01-01/125900-Let-us-resolve-to-further-strengthen-our-journey-forward-in-.md"><b>ආර්ථිකයෙන් ස්ථාවර වූ, ලෝකය ඉදිරියේ අභිමානවත් වූ ශ්‍රී ලංකාවක් ගොඩනැඟීමේ උදාර අරමුණින් යුතුව, 2027 වසරේ අපගේ ඉදිරි ගමන තව තවත් ශක්තිමත් කර ගන්නට අදිටන් කර ගනිමු - අගමැතිනිය</b></a> <code>07:45:00</code></li>
-    <li><a href="News/2027-01-01/125899-I-Invite-All-Sri-Lankan-People-to-Join-Hands-in-Brotherhood-.md"><b>පරිවර්තිත ශ්‍රී ලංකාවක් ගොඩනැඟීමේ ජාතික වගකීම ඉටු කිරීම සඳහා නව වසරේදී නව ජවයකින් හා සහෝදරත්වයෙන් අත්වැල් බැඳගනිමු යැයි සියලු ශ්‍රී ලාංකේය ජනතාවට ඇරයුම් කරනවා - ජනපති</b></a> <code>07:15:00</code></li>
-    <li><a href="News/2027-01-01/125898-World-Celebrates-the-Dawn-of-the-2027-New-Year.md"><b>ලොව පුරා 2027 නව වසර උදාව සමරයි</b></a> <code>06:45:00</code></li>
-    <li><a href="News/2027-01-01/125897-Today's-weather-forecast.md"><b>අද කාලගුණ නිවේදනය</b></a> <code>06:25:00</code></li>
+    <li><a href="News/2027-01-01/125911-93-Sri-Lankans-Arrested-in-Malaysia.md"><b>මැලේසියාවේදී ශ්‍රී ලාංකිකයන් 93 දෙනෙකු අත්අඩංගුවට</b></a> <code>17:25:00</code></li>
+    <li><a href="News/2027-01-01/125915-Buddhika-Pathirana-Further-Remanded.md"><b>බුද්ධික පතිරණ තවදුරටත් රක්ෂිත බන්ධනාගාරයට</b></a> <code>16:55:00</code></li>
+    <li><a href="News/2027-01-01/125917-New-Acting-CEO-Appointed-to-Sri-Lanka-Cricket.md"><b>ශ්‍රී ලංකා ක්‍රිකට් ආයතනයට නව වැඩබලන ප්‍රධාන විධායක නිලධාරියෙක් පත්කෙරේ</b></a> <code>16:27:51</code></li>
+    <li><a href="News/2027-01-01/125913-Renovation-Work-on-the-Kompanna-Weediya-Railway-Bridge-Comme.md"><b>කොම්පඤ්ඤ වීදිය දුම්රිය පාලමේ ප්‍රතිසංස්කරණ කටයුතු ආරම්භ කෙරේ</b></a> <code>15:50:00</code></li>
+    <li><a href="News/2027-01-01/125908-Human-Rights-Commission-Complaint-Inquiry-Information-Added-.md"><b>මානව හිමිකම් කොමිෂන් සභාවේ පැමිණිලි විභාග කිරීමේ තොරතුරු අද සිට වෙබ් අඩවියට එක්කෙරේ</b></a> <code>15:25:00</code></li>
   </ul>
 </details>
 
