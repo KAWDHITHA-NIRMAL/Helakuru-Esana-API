@@ -17,24 +17,24 @@
 
 <br><br>
 
-<a href="News/2026-12-31/125893-Colombo-Port's-Container-Operations-Surpass-the-09-Million-M.md">
-  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/export[1].jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2027-01-01/125902-Sri-Lanka-Warmly-Welcomes-the-2027-New-Year.md">
+  <img src="https://helakuru.sgp1.cdn.digitaloceanspaces.com/esana/images/lib/2027-new-year-srilanka.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>2026 වසර තුළ කොළඹ වරායේ කන්ටේනර් මෙහෙයුම් මිලියන 09 සීමාව පසු කරයි</h2>
-<p><i>Colombo Port's Container Operations Surpass the 09 Million Mark in 2026</i></p>
+<h2>2027 නව වසර ශ්‍රී ලංකාව උණුසුම් ලෙසින් පිළිගනියි</h2>
+<p><i>Sri Lanka Warmly Welcomes the 2027 New Year</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-31&color=2563eb&style=flat-square" alt="Date" />
-  <img src="https://img.shields.io/static/v1?label=Time&message=18%3A00%3A00&color=16a34a&style=flat-square" alt="Time" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2027-01-01&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Time&message=08%3A30%3A00&color=16a34a&style=flat-square" alt="Time" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Incidents&color=ea580c&style=flat-square" alt="Category" />
-  <img src="https://img.shields.io/static/v1?label=Comments&message=13&color=9333ea&style=flat-square" alt="Comments" />
+  <img src="https://img.shields.io/static/v1?label=Comments&message=37&color=9333ea&style=flat-square" alt="Comments" />
 </p>
 
 <br>
 
 <p>
-  <a href="News/2026-12-31/125893-Colombo-Port's-Container-Operations-Surpass-the-09-Million-M.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2027-01-01/125902-Sri-Lanka-Warmly-Welcomes-the-2027-New-Year.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -44,11 +44,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-31/125896-Two-Including-D.V.-Chanaka's-Brother-Remanded-Until-January-.md"><b>ඩී.වී. චානකගේ සහෝදරයා ඇතුළු දෙදෙනා ජනවාරි 13 දක්වා රිමාන්ඩ්</b></a> <code>17:30:00</code></li>
-    <li><a href="News/2026-12-31/125894-There-Is-No-Political-Disillusionment-or-Internal-Conflict-B.md"><b>මගේ ඉල්ලා අස්වීම පිටුපස කිසිදු දේශපාලන කලකිරීමක් හෝ අභ්‍යන්තර ගැටුමක් නැහැ - රන්ජන් ජයලාල්</b></a> <code>17:00:00</code></li>
-    <li><a href="News/2026-12-31/125891-Kaduwela-Mayor-Resigned-Because-He-Needed-More-Time-to-Adapt.md"><b>කඩුවෙල නගරාධිපතිවරයා ඉල්ලා අස්වුනේ ජනතා නියෝජිතයෙකු ලෙස හැඩ ගැසීමට ඔහුට තවත් කාලය අවශ්‍ය වූ නිසා - අනුර කරුණාතිලක</b></a> <code>16:30:00</code></li>
-    <li><a href="News/2026-12-31/125895-Inflation-Drops-to-9.0%.md"><b>උද්ධමනය 9.0% දක්වා පහළට</b></a> <code>16:05:00</code></li>
-    <li><a href="News/2026-12-31/125892-New-Year-2027-dawns-on-the-island-of-Kiribati.md"><b>කිරිබාති දූපතට 2027 නව වසර උදාවෙයි</b></a> <code>15:45:00</code></li>
+    <li><a href="News/2027-01-01/125901-May-it-be-a-year-that-brings-new-expectations-and-the-streng.md"><b>නව අපේක්ෂාවන් සහ අභියෝග ජය ගැනීමේ ශක්තිය උදා කර දෙන වසරක් වේවා - විපක්ෂ නායක</b></a> <code>08:00:00</code></li>
+    <li><a href="News/2027-01-01/125900-Let-us-resolve-to-further-strengthen-our-journey-forward-in-.md"><b>ආර්ථිකයෙන් ස්ථාවර වූ, ලෝකය ඉදිරියේ අභිමානවත් වූ ශ්‍රී ලංකාවක් ගොඩනැඟීමේ උදාර අරමුණින් යුතුව, 2027 වසරේ අපගේ ඉදිරි ගමන තව තවත් ශක්තිමත් කර ගන්නට අදිටන් කර ගනිමු - අගමැතිනිය</b></a> <code>07:45:00</code></li>
+    <li><a href="News/2027-01-01/125899-I-Invite-All-Sri-Lankan-People-to-Join-Hands-in-Brotherhood-.md"><b>පරිවර්තිත ශ්‍රී ලංකාවක් ගොඩනැඟීමේ ජාතික වගකීම ඉටු කිරීම සඳහා නව වසරේදී නව ජවයකින් හා සහෝදරත්වයෙන් අත්වැල් බැඳගනිමු යැයි සියලු ශ්‍රී ලාංකේය ජනතාවට ඇරයුම් කරනවා - ජනපති</b></a> <code>07:15:00</code></li>
+    <li><a href="News/2027-01-01/125898-World-Celebrates-the-Dawn-of-the-2027-New-Year.md"><b>ලොව පුරා 2027 නව වසර උදාව සමරයි</b></a> <code>06:45:00</code></li>
+    <li><a href="News/2027-01-01/125897-Today's-weather-forecast.md"><b>අද කාලගුණ නිවේදනය</b></a> <code>06:25:00</code></li>
   </ul>
 </details>
 
